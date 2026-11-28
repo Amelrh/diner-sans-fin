@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enregistreur de voix · Le Dîner qui ne finit jamais</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#12122A;color:#FFF4DE;max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.3em}.tip{opacity:.8;font-size:.9em;line-height:1.5}
+.l{background:#1d1d3d;border-radius:12px;padding:12px;margin:10px 0;border-left:5px solid var(--c)}
+.l b{color:var(--c)}.l p{font-size:1.15em;margin:.4em 0 .7em}.l small{opacity:.6}
+button{border:0;border-radius:8px;padding:9px 14px;margin-right:6px;font-weight:700;cursor:pointer;background:#F4B942;color:#2a1a0a}
+button.r{background:#e5484d;color:#fff}button:disabled{opacity:.4}.ok{color:#7ee787}
+#top{position:sticky;top:0;background:#12122A;padding:8px 0;z-index:5}
+</style></head><body>
+<div id="top"><h1>🎙 Enregistreur de voix</h1>
+<p class="tip">Lis chaque réplique <b>comme si tu la jouais</b> (pas comme si tu la lisais) : hésitations, souffle, sourire, c’est ça qui donne une vraie voix. Un enregistrement par réplique. Les silences au début/fin sont coupés et le volume est équilibré automatiquement (fichiers .wav). Ouvre cette page avec <code>http://localhost</code> (voir README) pour que le micro marche.</p>
+<button id="zip">⬇ Tout télécharger (.zip)</button> <span id="cnt"></span></div>
+<div id="list"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const COL={Sami:'#F4A259',Sara:'#5BC0BE',Karim:'#F4D35E',Mamie:'#B185DB',N:'#FFDF6B'},NAME={N:'Narrateur'};
+const LINES=[{"id": "intro_01", "w": "N", "t": "Il était une fois une famille de renards. Ce soir-là, Mamie Renarde fêtait ses quatre-vingt-dix ans. Le dîner, c’était à vingt heures. Pile."}, {"id": "intro_02", "w": "Sami", "t": "Oh là là… dix-neuf heures cinquante-six ! Mamie va me tuer."}, {"id": "intro_03", "w": "Sami", "t": "Allez, courage. Les lanternes sont allumées, ça sent la cannelle… j’ai peut-être encore une chance."}, {"id": "intro_04", "w": "Karim", "t": "Alors, il est prêt, ce gâteau ? Dis-moi qu’il est prêt !"}, {"id": "intro_05", "w": "Sara", "t": "Karim, c’est la troisième fois en cinq minutes."}, {"id": "intro_06", "w": "Karim", "t": "Un gâteau tout seul, c’est un gâteau en danger. Moi, je le surveille, c’est tout."}, {"id": "intro_07", "w": "Sara", "t": "Hmm. Je note. Page douze : « Karim, très constant dans l’effort. »"}, {"id": "intro_08", "w": "Karim", "t": "Hé ! C’est un compliment, ça ?"}, {"id": "intro_09", "w": "Mamie", "t": "Doucement, mes petits. On attend Sami. Une famille, ça mange ensemble."}, {"id": "intro_10", "w": "Mamie", "t": "Alors ? On est tous là ?"}, {"id": "intro_11", "w": "Sara", "t": "Presque. Il manque Sami. Il arrive toujours cinq minutes avant la fin du monde, celui-là."}, {"id": "intro_12", "w": "Sami", "t": "Me voilà, me voilà ! Pas de panique !"}, {"id": "intro_13", "w": "Karim", "t": "Sami ! Assieds-toi vite, le gâteau commence à me regarder bizarrement."}, {"id": "intro_14", "w": "N", "t": "Karim éclate de rire. Sara relève le nez de son carnet."}, {"id": "intro_15", "w": "Sami", "t": "Désolé… je suis passé par le chemin des lanternes. Il y avait plein de lucioles, vous auriez dû voir ça."}, {"id": "intro_16", "w": "Mamie", "t": "Ce n’est pas grave, mon grand. Tu arrives juste à temps."}, {"id": "intro_17", "w": "N", "t": "Sur la poitrine de Mamie, la vieille montre se met à briller…"}, {"id": "intro_18", "w": "Sara", "t": "Vous avez vu ? Elle brille. Et elle tourne beaucoup trop vite."}, {"id": "intro_19", "w": "Sami", "t": "Quoi ? Vu quoi ?"}, {"id": "intro_20", "w": "Mamie", "t": "Oh… déjà ? Je croyais avoir encore un peu de temps."}, {"id": "intro_21", "w": "N", "t": "Tic… tac… tic… Vingt heures."}, {"id": "intro_22", "w": "N", "t": "BOUM !"}, {"id": "intro_23", "w": "Mamie", "t": "Alors… on est… tous là… ?"}, {"id": "intro_24", "w": "Sami", "t": "…Hein ?"}, {"id": "intro_25", "w": "Sami", "t": "Attends. Je viens d’arriver, là."}, {"id": "intro_26", "w": "Sami", "t": "Les lanternes, la porte, la cannelle… tout recommence."}, {"id": "intro_27", "w": "N", "t": "Le dîner ne finira jamais. Sauf si Sami comprend enfin sa famille."}];
+const rec={};let stream,mr,chunks,curId;
+const ext=()=>'wav';
+async function clean(blob){const ctx=new (window.AudioContext||window.webkitAudioContext)();const b=await ctx.decodeAudioData(await blob.arrayBuffer());
+ const d=b.getChannelData(0),sr=b.sampleRate,w=Math.floor(sr*.01);let s=0,e=d.length;const lv=i=>{let m=0;for(let j=i;j<Math.min(i+w,d.length);j++)m=Math.max(m,Math.abs(d[j]));return m};
+ let pk=0;for(let i=0;i<d.length;i++)pk=Math.max(pk,Math.abs(d[i]));const th=Math.max(.02,pk*.06);
+ while(s<d.length&&lv(s)<th)s+=w;while(e>s&&lv(e-w)<th)e-=w;s=Math.max(0,s-Math.floor(sr*.05));e=Math.min(d.length,e+Math.floor(sr*.12));
+ const n=Math.max(1,e-s),off=new OfflineAudioContext(1,Math.ceil(n*32000/sr),32000),src=off.createBufferSource(),buf=ctx.createBuffer(1,n,sr);buf.copyToChannel(d.slice(s,e),0);src.buffer=buf;src.connect(off.destination);src.start();
+ const o=(await off.startRendering()).getChannelData(0);let m=0;for(const v of o)m=Math.max(m,Math.abs(v));const g=m?0.9/m:1;
+ const out=new DataView(new ArrayBuffer(44+o.length*2)),W=(p,t)=>[...t].forEach((c,i)=>out.setUint8(p+i,c.charCodeAt(0)));
+ W(0,'RIFF');out.setUint32(4,36+o.length*2,true);W(8,'WAVEfmt ');out.setUint32(16,16,true);out.setUint16(20,1,true);out.setUint16(22,1,true);out.setUint32(24,32000,true);out.setUint32(28,64000,true);out.setUint16(32,2,true);out.setUint16(34,16,true);W(36,'data');out.setUint32(40,o.length*2,true);
+ for(let i=0;i<o.length;i++)out.setInt16(44+i*2,Math.max(-1,Math.min(1,o[i]*g))*32767,true);return new Blob([out],{type:'audio/wav'})}
+
+function upd(){document.getElementById('cnt').textContent=Object.keys(rec).length+' / '+LINES.length+' enregistrées'}
+const list=document.getElementById('list');
+LINES.forEach(l=>{const d=document.createElement('div');d.className='l';d.style.setProperty('--c',COL[l.w]);
+ d.innerHTML=`<small>${l.id}</small><br><b>${NAME[l.w]||l.w}</b><p>${l.t}</p>
+ <button class="r" data-r="${l.id}">● Enregistrer</button><button data-p="${l.id}" disabled>▶ Écouter</button><span class="ok" id="ok_${l.id}"></span>`;list.appendChild(d)});
+list.onclick=async e=>{const r=e.target.dataset.r,p=e.target.dataset.p;
+ if(p&&rec[p]){new Audio(URL.createObjectURL(rec[p])).play();return}
+ if(!r)return;
+ if(mr&&mr.state=='recording'){mr.stop();return}
+ try{stream=stream||await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(x){alert('Micro refusé ou indisponible. Ouvre la page via http://localhost');return}
+ curId=r;chunks=[];mr=new MediaRecorder(stream);const btn=e.target;
+ mr.ondataavailable=ev=>chunks.push(ev.data);
+ mr.onstop=async()=>{rec[curId]=await clean(new Blob(chunks,{type:mr.mimeType}));btn.textContent='● Refaire';btn.disabled=false;
+  document.querySelector(`[data-p="${curId}"]`).disabled=false;document.getElementById('ok_'+curId).textContent=' ✓';upd()};
+ mr.start();btn.textContent='■ Stop'};
+document.getElementById('zip').onclick=async()=>{const z=new JSZip(),f=z.folder('voix');
+ for(const id in rec)f.file(id+'.'+ext(),rec[id]);
+ const b=await z.generateAsync({type:'blob'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='voix.zip';a.click()};
+upd();
+</script></body></html>

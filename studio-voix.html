@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12122A">
+<title>Studio Voix · Le Dîner qui ne finit jamais</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+<script src="https://unpkg.com/tone@14.7.77/build/Tone.js"></script>
+<script src="audio.js"></script>
+<script src="voices.js"></script>
+<script src="voix-off/durees.js"></script>
+<script src="voix-off/react/durees.js"></script>
+<script src="voix-off.js"></script>
+<style>
+:root{
+ --night:#12122A;--dusk:#1C1B42;--plum:#2B2155;--violet:#7A4EAB;--violet-l:#A57BD6;
+ --amber:#F4B942;--glow:#FFDF6B;--cream:#FFF4DE;--mint:#5FD3CE;--rose:#FF8A7A;
+ --surface:rgba(32,27,78,.62);--edge:rgba(244,185,66,.42);--edge-soft:rgba(255,244,222,.14);
+ --f-title:'Baloo 2','Fredoka',system-ui,sans-serif;--f-ui:'Fredoka','Nunito',system-ui,sans-serif;--f-body:'Nunito','Fredoka',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:radial-gradient(1200px 700px at 15% -10%,#3A2A6E 0%,transparent 55%),radial-gradient(900px 600px at 90% 10%,#5A2F6E 0%,transparent 50%),var(--night);color:var(--cream);font-family:var(--f-body)}
+body{padding:22px 18px 60px}
+a{color:var(--glow)}
+.wrap{max-width:1180px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px}
+h1{font:800 clamp(28px,4.4vw,48px)/1 var(--f-title);margin:0;letter-spacing:.01em}
+h1 span{color:var(--glow);text-shadow:0 0 24px rgba(255,223,107,.35)}
+.sub{color:rgba(255,244,222,.72);font-size:clamp(13px,1.5vw,16px);line-height:1.5;max-width:720px;margin:.4em 0 0}
+.badge{display:inline-flex;align-items:center;gap:.45em;padding:.35em .8em;border:1px solid var(--edge);border-radius:99px;background:rgba(244,185,66,.08);font:600 .78em var(--f-ui);color:var(--glow);white-space:nowrap}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 20px;padding:12px 14px;border:1px solid var(--edge-soft);border-radius:18px;background:var(--surface);backdrop-filter:blur(14px)}
+.toolbar label{font:600 .82em var(--f-ui);display:flex;align-items:center;gap:.5em;color:rgba(255,244,222,.8)}
+input[type=range]{accent-color:var(--amber);cursor:pointer}
+button{font:700 .9em var(--f-ui);border:0;border-radius:12px;padding:.62em 1em;background:var(--amber);color:#2a1a0a;cursor:pointer;transition:transform .12s ease,filter .12s ease;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+button:active{transform:translateY(1px) scale(.99)}
+button.ghost{background:rgba(255,244,222,.08);color:var(--cream);border:1px solid var(--edge-soft);box-shadow:none}
+button.violet{background:var(--violet);color:#fff}
+button.small{padding:.45em .7em;font-size:.8em;border-radius:10px}
+button.emo{background:rgba(122,78,171,.35);color:var(--cream);border:1px solid rgba(165,123,214,.35);padding:.42em .62em;font-size:.78em;box-shadow:none}
+button.emo:hover{background:rgba(122,78,171,.6)}
+canvas#viz{width:100%;height:74px;display:block;border-radius:14px;background:linear-gradient(180deg,rgba(18,18,42,.9),rgba(43,33,85,.55));border:1px solid var(--edge-soft);margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.card{position:relative;padding:16px;border:1px solid var(--edge-soft);border-radius:22px;background:linear-gradient(160deg,rgba(43,33,85,.75),rgba(28,27,66,.6));backdrop-filter:blur(12px);box-shadow:0 18px 40px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.08);overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 100% 0,var(--tint,rgba(244,185,66,.16)),transparent 70%);opacity:.18;pointer-events:none}
+.head{display:flex;gap:12px;align-items:center;margin-bottom:10px;position:relative}
+.avatar{width:62px;height:62px;flex:0 0 62px;border-radius:50%;display:grid;place-items:center;font-size:32px;background:radial-gradient(circle at 35% 30%,#6A4AA8,#241B4A);border:2px solid var(--tint,#F4B942);box-shadow:0 0 26px var(--tint,rgba(244,185,66,.3))}
+.name{font:800 1.35em var(--f-title);line-height:1.05;color:var(--tint,#FFDF6B)}
+.role{font:600 .78em var(--f-ui);color:rgba(255,244,222,.78);line-height:1.35;margin-top:.2em}
+.refs{font-size:.72em;color:rgba(255,244,222,.48);margin-top:.15em}
+.phrase{width:100%;margin:8px 0 10px;padding:.65em .8em;border-radius:12px;border:1px solid var(--edge-soft);background:rgba(18,18,42,.55);color:var(--cream);font:400 .86em var(--f-body);resize:vertical;min-height:58px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:7px 14px;margin:8px 0 10px}
+.ctrl{display:flex;flex-direction:column;gap:2px}
+.ctrl span{font:600 .7em var(--f-ui);color:rgba(255,244,222,.62);display:flex;justify-content:space-between}
+.ctrl span b{color:var(--tint,#FFDF6B);font-weight:700}
+.ctrl input{width:100%}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.emotions{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px;padding-top:9px;border-top:1px dashed rgba(255,244,222,.14)}
+.emotions .lab{width:100%;font:700 .68em var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,244,222,.45);margin-bottom:1px}
+.music{margin-top:26px;padding:18px;border:1px solid var(--edge-soft);border-radius:22px;background:var(--surface);backdrop-filter:blur(14px)}
+.music h2{font:800 1.4em var(--f-title);margin:0 0 .2em;color:var(--glow)}
+.music p{margin:.2em 0 1em;color:rgba(255,244,222,.65);font-size:.86em}
+.tracks{display:flex;flex-wrap:wrap;gap:8px}
+.tracks button.on{background:var(--mint);color:#082A28;box-shadow:0 0 22px rgba(95,211,206,.35)}
+.note{margin-top:22px;padding:14px 16px;border-left:3px solid var(--amber);background:rgba(244,185,66,.07);border-radius:0 12px 12px 0;font-size:.85em;line-height:1.6;color:rgba(255,244,222,.78)}
+.note b{color:var(--glow)}
+footer{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:rgba(255,244,222,.45);font-size:.78em}
+.kbd{display:inline-block;padding:.1em .4em;border:1px solid var(--edge-soft);border-radius:5px;background:rgba(255,255,255,.06);font-family:ui-monospace,monospace;font-size:.9em}
+@media(max-width:560px){body{padding:14px 10px 40px}.controls{grid-template-columns:1fr}.avatar{width:52px;height:52px;flex-basis:52px;font-size:26px}}
+.real{margin:18px 0 26px;padding:18px;border:1px solid var(--edge-soft);border-radius:22px;background:linear-gradient(160deg,rgba(43,33,85,.7),rgba(28,27,66,.55));backdrop-filter:blur(12px)}
+.real h2{font-size:1.05em;margin:0 0 6px}
+.real .hint{font-size:.82em;opacity:.72;margin:0 0 14px;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{border:1px solid var(--edge-soft);background:rgba(255,255,255,.04);color:inherit;border-radius:999px;padding:7px 14px;font:inherit;font-size:.85em;cursor:pointer;transition:.18s}
+.chip:hover{background:rgba(255,255,255,.1)}
+.chip.on{background:var(--amber,#F4B942);color:#2B2155;border-color:transparent;font-weight:700}
+.rlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.rline{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.06);cursor:pointer;font:inherit;color:inherit;text-align:left;font-size:.83em;transition:.15s}
+.rline:hover{background:rgba(244,185,66,.12);border-color:rgba(244,185,66,.35)}
+.rline .d{opacity:.55;font-variant-numeric:tabular-nums;font-size:.85em;margin-left:auto;white-space:nowrap}
+.rline .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+</style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div>
+  <div class="badge">🎬 Voice director · studio d’animation</div>
+  <h1>Le <span>Casting</span> des Renard</h1>
+  <p class="sub">Cinq vraies voix de comédiens, réenregistrées puis transformées en voix de cartoon : hauteur, formants, grain, souffle, reverb. Écoute les prises jouées, règle le moteur synthétique, exporte le casting.</p>
+ </div>
+ <div class="row">
+  <button id="boot" class="violet">▶ Activer le son</button>
+  <a href="index.html"><button class="ghost">← Retour au jeu</button></a>
+ </div>
+</header>
+
+<div class="toolbar">
+ <label>Volume <input id="vol" type="range" min="0" max="1" step=".02" value=".9"></label>
+ <button id="panic" class="ghost small">■ Tout couper</button>
+ <button id="reset" class="ghost small">↺ Profils d’origine</button>
+ <button id="export" class="ghost small">⬇ Exporter le casting</button>
+ <span id="state" class="badge" style="margin-left:auto">Son en veille</span>
+</div>
+
+<canvas id="viz" width="1200" height="150"></canvas>
+
+<section class="real" id="real">
+ <h2>🎙️ Les vraies voix (prises jouées)</h2>
+ <p class="hint">Les répliques du jeu et les réactions sont jouées par de vrais comédiens, puis transformées en voix de cartoon. Cliquez pour écouter la prise réelle.</p>
+ <div class="chips" id="rchips"></div>
+ <div class="rlist" id="rlist"></div>
+</section>
+
+<div class="grid" id="cards"></div>
+
+<section class="music">
+ <h2>🎵 Les cinq musiques</h2>
+ <p>Composées en code avec Tone.js : maison, dîner, boucle temporelle, victoire, suspense. Chaque piste a son instrumentation et son tempo.</p>
+ <div class="tracks" id="tracks"></div>
+</section>
+
+<div class="note">
+ <b>Direction de voix.</b> Sami est clair, rapide, avec des scoops de fin de phrase. Sara est plus basse, lisse, presque murmurée sur les fins. Karim est grave, rugueux, avec du growl et un rire de ventre. Mamie est chaude, soufflée, lente, très réverbérée. Le narrateur est un conteur suspendu, pas une voix de synthèse réaliste. Les boutons d’émotion utilisent le même conduit vocal : c’est le même personnage qui rit, doute, triomphe ou s’attriste.
+</div>
+
+<footer>
+ <span>Raccourcis : <span class="kbd">1</span>–<span class="kbd">5</span> écouter le personnage · <span class="kbd">R</span> rire · <span class="kbd">Espace</span> couper</span>
+ <span>Le Dîner qui ne finit jamais · studio voix v2</span>
+</footer>
+</div>
+
+<script>
+const $=i=>document.getElementById(i);
+const CHARS=[
+ {k:'Sami', emoji:'🦊', tint:'#FF8A7A', phrase:"Oh là là… dix-neuf heures cinquante-six ! Mamie va me tuer."},
+ {k:'Sara', emoji:'🦊', tint:'#5FD3CE', phrase:"Hmm. Je note. Page douze : « Karim, très constant dans l’effort. »"},
+ {k:'Karim', emoji:'🦊', tint:'#FFD166', phrase:"Un gâteau tout seul, c’est un gâteau en danger. Moi, je le surveille, c’est tout."},
+ {k:'Mamie', emoji:'🦊', tint:'#D2A8F0', phrase:"Doucement, mes petits. Une famille, ça mange ensemble."},
+ {k:'N', emoji:'🕰️', tint:'#F4B942', phrase:"Il était une fois une famille de renards. Ce soir-là, Mamie Renarde fêtait ses quatre-vingt-dix ans."}
+];
+const EMO=[
+ ['laugh','😂 rire'],['chuckle','😊 petit rire'],['giggle','🤭 fou rire'],['gasp','😮 surprise'],
+ ['oh','😯 oh'],['huh','🤨 hein ?'],['think','🤔 réflexion'],['hum','🎶 fredonne'],
+ ['win','🏆 victoire'],['sad','😢 tristesse'],['sigh','😮‍💨 soupir'],['tsk','😒 tsk'],
+ ['yum','😋 miam'],['gulp','😬 gulp'],['panic','😱 panique'],['scoff','😏 narquois']
+];
+const MUSN={maison:'🏠 Maison',diner:'🍰 Dîner',boucle:'⏳ Boucle',victoire:'🏆 Victoire',suspense:'😰 Suspense'};
+let AC=null, master=null, analyser=null, data=null, booted=false, current=null, MSONG=null;
+const BASE={};
+
+function boot(){
+ if(booted){AC.resume();return}
+ AC=new (window.AudioContext||window.webkitAudioContext)();
+ AC.resume();
+ master=AC.createGain(); master.gain.value=+$('vol').value;
+ analyser=AC.createAnalyser(); analyser.fftSize=512; analyser.smoothingTimeConstant=.82;
+ data=new Uint8Array(analyser.frequencyBinCount);
+ master.connect(analyser); analyser.connect(AC.destination);
+ VOX.init(AC,master); MUS.init(AC,master);
+ booted=true; $('state').textContent='Son actif'; $('boot').textContent='🔊 Son actif';
+ draw();
+}
+$('boot').onclick=boot;
+document.addEventListener('pointerdown',()=>{if(!booted)boot()},{once:true});
+
+function fmt(v){return (+v).toFixed(2)}
+function build(){
+ $('cards').innerHTML=CHARS.map(c=>{
+  const P=VOX.getProfile(c.k); BASE[c.k]=JSON.parse(JSON.stringify(P));
+  return `<article class="card" style="--tint:${c.tint}" data-k="${c.k}">
+   <div class="head">
+    <div class="avatar">${c.emoji}</div>
+    <div><div class="name">${c.k==='N'?'Narrateur':c.k}</div><div class="role">${P.role}</div><div class="refs">Réf. : ${P.refs}</div></div>
+   </div>
+   <textarea class="phrase" data-phrase="${c.k}" rows="2">${c.phrase}</textarea>
+   <div class="controls">
+    <label class="ctrl"><span>Hauteur <b data-out="f0">${fmt(P.f0)} Hz</b></span><input data-p="f0" type="range" min="110" max="380" step="1" value="${P.f0}"></label>
+    <label class="ctrl"><span>Timbre (formants) <b data-out="formant">${fmt(P.formant)}</b></span><input data-p="formant" type="range" min=".78" max="1.32" step=".01" value="${P.formant}"></label>
+    <label class="ctrl"><span>Souffle <b data-out="breath">${fmt(P.breath)}</b></span><input data-p="breath" type="range" min="0" max=".32" step=".005" value="${P.breath}"></label>
+    <label class="ctrl"><span>Vibrato <b data-out="vibDepth">${fmt(P.vibDepth)}</b></span><input data-p="vibDepth" type="range" min="0" max="45" step="1" value="${P.vibDepth}"></label>
+    <label class="ctrl"><span>Rugosité <b data-out="growl">${fmt(P.growl)}</b></span><input data-p="growl" type="range" min="0" max=".6" step=".01" value="${P.growl}"></label>
+    <label class="ctrl"><span>Sourire <b data-out="smile">${fmt(P.smile)}</b></span><input data-p="smile" type="range" min="0" max=".2" step=".005" value="${P.smile}"></label>
+   </div>
+   <div class="actions">
+    <button data-say="${c.k}">▶ Dire la réplique</button>
+    <button class="ghost small" data-reset="${c.k}">↺</button>
+   </div>
+   <div class="emotions"><span class="lab">Émotions du personnage</span>
+    ${EMO.map(([id,label])=>`<button class="emo" data-emo="${id}" data-k="${c.k}">${label}</button>`).join('')}
+   </div>
+  </article>`;
+ }).join('');
+}
+build();
+
+$('cards').addEventListener('input',e=>{
+ const inp=e.target.closest('input[data-p]'); if(!inp)return;
+ const card=inp.closest('.card'), k=card.dataset.k, p=inp.dataset.p, v=+inp.value;
+ VOX.setProfile(k,{[p]:v});
+ const out=card.querySelector(`[data-out="${p}"]`);
+ if(out) out.textContent=(p==='f0'?v.toFixed(0)+' Hz':fmt(v));
+});
+$('cards').addEventListener('click',e=>{
+ const b=e.target.closest('button'); if(!b)return;
+ if(!booted)boot();
+ if(b.dataset.say){
+  const k=b.dataset.say, txt=document.querySelector(`[data-phrase="${k}"]`).value;
+  VOX.speak({id:'studio',t:txt},k,{rate:1,pitch:1});
+  flash(b);
+ }
+ if(b.dataset.emo){VOX.react(b.dataset.k,b.dataset.emo,0,1);flash(b)}
+ if(b.dataset.reset){
+  const k=b.dataset.reset; VOX.setProfile(k,BASE[k]); build(); flash(b);
+ }
+});
+function flash(b){b.animate([{transform:'scale(.96)'},{transform:'scale(1)'}],{duration:180,easing:'ease-out'})}
+
+$('vol').oninput=e=>{if(master)master.gain.setTargetAtTime(+e.target.value,AC.currentTime,.03)};
+$('panic').onclick=()=>{VOX.stop(true);VOIXOFF.stop();MUS.stop();if(MSONG){MSONG.stop();MSONG=null}current=null;markTracks();$('state').textContent='Silence'};
+$('reset').onclick=()=>{VOX.resetProfiles();build();$('state').textContent='Profils d’origine'};
+$('export').onclick=()=>{
+ const data={version:2,profiles:{},overrides:VOX.custom()};
+ CHARS.forEach(c=>data.profiles[c.k]=VOX.getProfile(c.k));
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='casting-renard.json';a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+
+$('tracks').innerHTML=Object.entries(MUSN).map(([n,l])=>`<button data-m="${n}">${l}</button>`).join('')+'<button class="ghost" data-m="">■ Stop</button>';
+function markTracks(){document.querySelectorAll('#tracks [data-m]').forEach(b=>b.classList.toggle('on',b.dataset.m===current))}
+$('tracks').onclick=e=>{
+ const b=e.target.closest('button'); if(!b)return;
+ if(!booted)boot();
+ if(!b.dataset.m){MUS.stop();if(MSONG){MSONG.stop();MSONG=null}current=null;markTracks();return}
+ const FILE={maison:'musique/menu',diner:'musique/diner',boucle:'musique/boucle',victoire:'musique/fenetre',suspense:'musique/boucle'};
+ if(MSONG){MSONG.stop();MSONG=null}
+ MUS.stop();
+ if(window.Howl&&FILE[b.dataset.m]){
+  MSONG=new Howl({src:[FILE[b.dataset.m]+'.mp3'],loop:true,volume:.35,html5:true,onloaderror:()=>{MSONG=null;if(MUS.play(b.dataset.m)){current=b.dataset.m;markTracks()}}});
+  MSONG.play();current=b.dataset.m;markTracks();$('state').textContent='Musique : '+MUSN[current];
+ } else if(MUS.play(b.dataset.m)){current=b.dataset.m;markTracks();$('state').textContent='Musique : '+MUSN[current]}
+ else $('state').textContent='Musique indisponible';
+};
+
+/* Visualiseur */
+const cv=$('viz'), cx=cv.getContext('2d');
+function draw(){
+ requestAnimationFrame(draw);
+ if(!analyser)return;
+ analyser.getByteFrequencyData(data);
+ const w=cv.width,h=cv.height;
+ cx.clearRect(0,0,w,h);
+ const bars=72, step=Math.floor(data.length*.72/bars);
+ for(let i=0;i<bars;i++){
+  let v=0; for(let j=0;j<step;j++) v=Math.max(v,data[i*step+j]);
+  const bh=Math.max(2,(v/255)*h*.92);
+  const x=i*(w/bars), y=h-bh;
+  const g=cx.createLinearGradient(0,y,0,h);
+  g.addColorStop(0,'#FFDF6B');g.addColorStop(.5,'#F4B942');g.addColorStop(1,'#7A4EAB');
+  cx.fillStyle=g; cx.globalAlpha=.85;
+  cx.fillRect(x+1,y,w/bars-3,bh);
+ }
+ cx.globalAlpha=1;
+}
+
+/* Raccourcis */
+addEventListener('keydown',e=>{
+ if(e.target.matches('textarea,input'))return;
+ const n=+e.key;
+ if(n>=1&&n<=5){const k=CHARS[n-1].k;if(!booted)boot();VOX.speak({id:'studio',t:document.querySelector(`[data-phrase="${k}"]`).value},k,{rate:1,pitch:1})}
+ if(e.key.toLowerCase()==='r'){if(!booted)boot();VOX.react('Karim','laugh',0,1)}
+ if(e.code==='Space'){e.preventDefault();VOX.stop(true);MUS.stop();current=null;markTracks()}
+});
+
+/* ---------- vraies voix ---------- */
+const RCHARS=['Sami','Sara','Karim','Mamie','N'];
+const EMOFR={laugh:'rire',chuckle:'petit rire',giggle:'fou rire',gasp:'surprise',oh:'oh',huh:'hein ?',think:'réflexion',hum:'fredonne',win:'victoire',sad:'tristesse',sigh:'soupir',tsk:'tsk',yum:'miam',gulp:'gulp',panic:'panique',scoff:'narquois'};
+let rsel='Sami';
+function rrender(){
+ if(!window.VOIXOFF){$('real').style.display='none';return}
+ $('rchips').innerHTML=RCHARS.map(k=>`<button class="chip${k===rsel?' on':''}" data-rk="${k}">${k==='N'?'Narrateur':k}</button>`).join('');
+ const L=VOIXOFF.lines,R=VOIXOFF.reactions,items=[];
+ for(const id in L) if(L[id].who===rsel) items.push({f:'voix-off/'+id+'.mp3',t:(L[id].text||id),d:L[id].dur});
+ for(const id in R) if(R[id].who===rsel) items.push({f:'voix-off/react/'+id+'.mp3',t:'['+(EMOFR[R[id].kind]||R[id].kind)+'] '+R[id].text,d:R[id].dur});
+ $('rlist').innerHTML=items.map(o=>`<button class="rline" data-rf="${o.f}"><span class="t">${o.t}</span><span class="d">${o.d.toFixed(1)}s</span></button>`).join('');
+}
+$('rchips').onclick=e=>{const b=e.target.closest('[data-rk]');if(!b)return;rsel=b.dataset.rk;rrender()};
+$('rlist').onclick=e=>{const b=e.target.closest('[data-rf]');if(!b)return;VOIXOFF.play(b.dataset.rf,{vol:+$('vol').value})};
+rrender();
+</script>
+</body>
+</html>

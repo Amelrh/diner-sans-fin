@@ -1,0 +1,470 @@
+[
+ {
+  "n": 0,
+  "id": "n3_01",
+  "who": "N",
+  "text": "La cuisine. Vingt heures. Encore.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 1,
+  "id": "n3_02",
+  "who": "N",
+  "text": "Trois bocaux brillent sur l’étagère.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 2,
+  "id": "n3_03",
+  "who": "Mamie",
+  "text": "Mon petit…",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 3,
+  "id": "n3_04",
+  "who": "Mamie",
+  "text": "Je te connais depuis toujours.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 4,
+  "id": "n3_05",
+  "who": "Sami",
+  "text": "Heu…",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 5,
+  "id": "n3_06",
+  "who": "Mamie",
+  "text": "C’est exactement le problème.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 6,
+  "id": "n3_07",
+  "who": "N",
+  "text": "Elle ouvre son carnet. Page un.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 7,
+  "id": "n3_08",
+  "who": "Mamie",
+  "text": "Un bocal. Une leçon.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 8,
+  "id": "n3_09",
+  "who": "Mamie",
+  "text": "Je surveille un bocal. Un seul.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 9,
+  "id": "n3_10",
+  "who": "Sami",
+  "text": "Et si je prends le bon ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 10,
+  "id": "n3_11",
+  "who": "Mamie",
+  "text": "Tu gagnes. Sinon, je garde tout.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 11,
+  "id": "n3_12",
+  "who": "N",
+  "text": "Quatre manches. Choisis vite.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 12,
+  "id": "n3_13",
+  "who": "Mamie",
+  "text": "Hm. Bien joué.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 13,
+  "id": "n3_14",
+  "who": "Sami",
+  "text": "Deux parts !",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 14,
+  "id": "n3_50",
+  "who": "Sami",
+  "text": "Trois parts ! Le jackpot.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 15,
+  "id": "n3_51",
+  "who": "Mamie",
+  "text": "Profite. Ça ne durera pas.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 16,
+  "id": "n3_52",
+  "who": "Sami",
+  "text": "Un biscuit. Sec.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 17,
+  "id": "n3_53",
+  "who": "Mamie",
+  "text": "Les biscuits, c’est honnête.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 18,
+  "id": "n3_15",
+  "who": "Mamie",
+  "text": "Je t’attendais.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 19,
+  "id": "n3_16",
+  "who": "Sami",
+  "text": "Comment elle savait ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 20,
+  "id": "n3_17",
+  "who": "Mamie",
+  "text": "Le baklawa. Encore.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 21,
+  "id": "n3_18",
+  "who": "N",
+  "text": "Elle note. Sans regarder.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 22,
+  "id": "n3_19",
+  "who": "N",
+  "text": "Le carnet griffonne. Page deux.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 23,
+  "id": "n3_20",
+  "who": "Sami",
+  "text": "Attends… je rembobine.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 24,
+  "id": "n3_21",
+  "who": "N",
+  "text": "Mamie ne rejoue pas pareil.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 25,
+  "id": "n3_22",
+  "who": "Sami",
+  "text": "Elle a changé de bocal ?!",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 26,
+  "id": "n3_23",
+  "who": "Mamie",
+  "text": "Je ne répète jamais. Jamais.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 27,
+  "id": "n3_24",
+  "who": "N",
+  "text": "Plus de bougie. Le temps tient bon.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 28,
+  "id": "n3_25",
+  "who": "Mamie",
+  "text": "Maintenant, le sac de jetons.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 29,
+  "id": "n3_26",
+  "who": "N",
+  "text": "Dix jetons. Trois bocaux. Répartis.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 30,
+  "id": "n3_27",
+  "who": "Sami",
+  "text": "Dix jetons ? Pour quoi faire ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 31,
+  "id": "n3_28",
+  "who": "Mamie",
+  "text": "Pour parier sur tes envies.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 32,
+  "id": "n3_29",
+  "who": "N",
+  "text": "Un jeton tiré au hasard. Dix manches.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 33,
+  "id": "n3_30",
+  "who": "Mamie",
+  "text": "Un bocal vide s’endort.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 34,
+  "id": "n3_31",
+  "who": "Sami",
+  "text": "Alors je répartis comment ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 35,
+  "id": "n3_32",
+  "who": "Mamie",
+  "text": "Devine. Moi, je te connais.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 36,
+  "id": "n3_33",
+  "who": "N",
+  "text": "Le sac se vide. Le carnet compte.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 37,
+  "id": "n3_34",
+  "who": "Mamie",
+  "text": "Les biscuits secs… vraiment ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 38,
+  "id": "n3_39",
+  "who": "Mamie",
+  "text": "Je te connais trop bien.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 39,
+  "id": "n3_40",
+  "who": "Sami",
+  "text": "Encore raté.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 40,
+  "id": "n3_35",
+  "who": "Mamie",
+  "text": "Trois parts égales. Tu as compris.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 41,
+  "id": "n3_36",
+  "who": "Sami",
+  "text": "Elle ne sait plus où regarder.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 42,
+  "id": "n3_37",
+  "who": "N",
+  "text": "Ses yeux tournent. Le carnet tombe.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 43,
+  "id": "n3_38",
+  "who": "Mamie",
+  "text": "Mon petit… tu m’as eue.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 44,
+  "id": "n3_42",
+  "who": "N",
+  "text": "Le silence s’installe. Doré.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 45,
+  "id": "n3_43",
+  "who": "Mamie",
+  "text": "Voilà. Tu as appris.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 46,
+  "id": "n3_44",
+  "who": "Sami",
+  "text": "Le hasard, ça se mélange.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 47,
+  "id": "n3_45",
+  "who": "Mamie",
+  "text": "Et moi, je range mes bocaux.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 48,
+  "id": "n3_46",
+  "who": "N",
+  "text": "Le silence s’installe. Tiède.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 49,
+  "id": "n3_47",
+  "who": "Mamie",
+  "text": "C’est bien. C’est sûr.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 50,
+  "id": "n3_48",
+  "who": "Sami",
+  "text": "J’ai encore tout misé.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 51,
+  "id": "n3_49",
+  "who": "Mamie",
+  "text": "Un jour, mon grand.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ }
+]

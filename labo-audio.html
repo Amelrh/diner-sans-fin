@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Labo audio · Le Dîner qui ne finit jamais</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#12122A;color:#FFF4DE;max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:1.3em}h2{font-size:1.05em;margin:1.4em 0 .4em;color:#F4B942}.tip{opacity:.75;font-size:.9em;line-height:1.5}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.who{width:84px;font-weight:700}
+button{border:0;border-radius:8px;padding:8px 12px;font-weight:700;cursor:pointer;background:#F4B942;color:#2a1a0a}
+button.m{background:#7A4EAB;color:#fff}button.s{background:#e5484d;color:#fff}
+input[type=text]{flex:1;min-width:240px;padding:8px;border-radius:8px;border:1px solid #7A4EAB;background:#1d1d3d;color:#FFF4DE}
+label{font-size:.9em}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+<script src="https://unpkg.com/tone@14.7.77/build/Tone.js"></script>
+<script src="audio.js"></script>
+<script src="voices.js"></script>
+<script src="voix-off/durees.js"></script>
+<script src="voix-off/react/durees.js"></script>
+<script src="voix-off.js"></script></head><body>
+<h1>🎧 Labo audio — voix cartoon &amp; musiques</h1>
+<p class="tip">Clique n’importe quel bouton pour démarrer le son. Les voix sont synthétisées (aucune voix humaine, aucun fichier). Chaque clic sur « Dire » donne une prise légèrement différente, comme un vrai enregistrement. Les réglages fins (hauteur, vitesse, rire, souffle…) sont dans la table <code>PP</code> de <code>audio.js</code>.</p>
+<h2>Voix</h2>
+<div class="row"><input id="txt" type="text" value="Oh là là… dix-neuf heures cinquante-six ! Mamie va me tuer."></div>
+<div class="row"><label>Hauteur <input id="pc" type="range" min=".6" max="1.6" step=".05" value="1"></label>
+<label>Vitesse <input id="rt" type="range" min=".7" max="1.5" step=".05" value="1"></label></div>
+<div id="chars"></div>
+<h2>Musiques</h2>
+<div class="row" id="mus"></div>
+<script>
+let AC,M;
+function boot(){if(AC){AC.resume();return}AC=new (window.AudioContext||window.webkitAudioContext)();AC.resume();M=AC.createGain();M.connect(AC.destination);VOX.init(AC,M);MUS.init(AC,M)}
+const $=i=>document.getElementById(i),NM={N:'Narrateur'},EMJ={laugh:'😂 rire',chuckle:'😊 petit rire',gasp:'😮 surprise',oh:'😯 oh',huh:'🤨 huh ?',think:'🤔 réflexion',hum:'🎶 fredonne',win:'🏆 victoire',sad:'😢 tristesse',sigh:'😮‍💨 soupir',tsk:'😒 tsk',yum:'😋 miam',gulp:'😬 gulp',panic:'😱 panique',giggle:'🤭 fou rire',scoff:'😏 soupir narquois'};
+$('chars').innerHTML=VOX.chars.map(k=>`<div class="row"><span class="who">${NM[k]||k}</span><button data-s="${k}">▶ Dire</button>${VOX.kinds.map(e=>`<button class="m" data-k="${k}" data-e="${e}">${EMJ[e]||e}</button>`).join('')}</div>`).join('');
+$('chars').onclick=e=>{const b=e.target.closest('button');if(!b)return;boot();const pc=+$('pc').value;
+ if(b.dataset.s)VOX.speak({id:'lab',t:$('txt').value},b.dataset.s,{rate:+$('rt').value,pitch:pc});
+ else VOX.react(b.dataset.k,b.dataset.e,0,pc)};
+const MN={maison:'🏠 Maison',diner:'🍰 Dîner',boucle:'⏳ Boucle',victoire:'🏆 Victoire',suspense:'😰 Suspense'};
+$('mus').innerHTML=MUS.names.map(n=>`<button data-m="${n}">${MN[n]||n}</button>`).join('')+'<button class="s" data-m="">■ Stop</button><button class="m" data-sfx="boom">💥 boum</button><button class="m" data-sfx="glow">✨ montre</button>';
+$('mus').onclick=e=>{const b=e.target.closest('button');if(!b)return;boot();
+ if(b.dataset.sfx){VOX.sfx(b.dataset.sfx);return}
+ if(b.dataset.m===''){MUS.stop();return}
+ if(!MUS.play(b.dataset.m))alert('Tone.js n’est pas chargé (connexion ?) : la musique ne peut pas démarrer.')};
+</script></body></html>

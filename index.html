@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12122A">
+<title>Le Dîner qui ne finit jamais</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦊</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+<script async src="https://unpkg.com/tone@14.7.77/build/Tone.js"></script>
+<link rel="stylesheet" href="style.css?v=5.9">
+<link rel="stylesheet" href="style-n5.css?v=6.0">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+<div id="stage">
+<svg id="sv" viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Scène du jeu"></svg>
+<div id="fx"></div><div id="fog"></div><div id="vig"></div><div id="lb"><i></i><i></i></div><div id="flash"></div><div id="cap"></div><div id="lyr" aria-live="off"></div>
+<div id="ctl" class="hid"><button id="mu">Son : oui</button><button id="sk">Passer l’intro ⏭</button></div>
+<div id="box" class="hid" role="button" aria-live="polite" tabindex="0"><svg id="pt" viewBox="-52 -70 104 104"></svg><div id="col"><span id="who"></span><span id="txt"></span></div>
+ <svg id="nx" viewBox="0 0 24 24"><path d="M4 7l8 10 8-10z" fill="currentColor"/></svg><div id="pg"><b></b></div></div>
+
+<!-- =====================================================================
+     NIVEAU 2 « Le Gros Gâteau » — interface de jeu (ajout v5)
+     ===================================================================== -->
+<div id="n2" class="hid" aria-live="polite">
+  <div id="n2hud">
+    <div class="n2-pill"><span class="n2-lab">Manche</span><b id="n2r">1</b><span class="n2-of">/9</span></div>
+    <div class="n2-pill n2-parts"><span class="n2-sami">Sami <b id="n2ps">0</b></span><span class="n2-dot">·</span><span class="n2-sara">Sara <b id="n2pa">0</b></span></div>
+    <div class="n2-pill n2-candles" id="n2candles" title="Bougies de rembobinage"></div>
+  </div>
+
+  <div id="n2banner" aria-hidden="true"></div>
+  <div id="n2ghost" class="hid"></div>
+
+  <div id="n2choices" class="hid">
+    <button id="n2p" class="n2btn n2btn-p" aria-label="Porter le gâteau avec Sara">
+      <span class="n2ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 34h32v6H8zM12 34V22h24v12" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="17" cy="17" r="4" fill="currentColor"/><circle cx="31" cy="17" r="4" fill="currentColor"/><path d="M21 17h6" stroke="currentColor" stroke-width="3"/></svg></span>
+      <span class="n2txt"><b>Porter</b><small>à deux, 4 parts chacun</small></span>
+    </button>
+    <button id="n2g" class="n2btn n2btn-g" aria-label="Grignoter les restes">
+      <span class="n2ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M10 30c0-7 6-12 14-12s14 5 14 12z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 30h36v5H6z" fill="currentColor"/><circle cx="24" cy="12" r="3" fill="currentColor"/></svg></span>
+      <span class="n2txt"><b>Grignoter</b><small>seul, 3 parts garanties</small></span>
+    </button>
+  </div>
+  <p id="n2hint" class="hid">Porter seul, le gâteau tombe. Sara décide aussi.</p>
+
+  <div id="n2result" class="hid">
+    <div id="n2res-parts"></div>
+    <p id="n2res-sara"></p>
+    <div class="n2res-row">
+      <button id="n2res-go">Continuer</button>
+      <button id="n2res-rw" class="gl2">⏪ Rembobiner <small>(6)</small></button>
+    </div>
+  </div>
+
+  <div id="n2bet" class="hid">
+    <p class="n2bet-q">Si je porte, Sara fait quoi ?</p>
+    <div class="n2bet-row">
+      <button data-v="porte">Elle porte</button>
+      <button data-v="grignote">Elle grignote</button>
+      <button data-v="part" class="gl2">Elle part avec</button>
+    </div>
+  </div>
+
+  <div id="n2fx" aria-hidden="true"></div>
+
+  <div id="n2art" class="hid" aria-hidden="true">
+    <img src="assets/n2/tableau-gateau.jpg" alt="Le gros gâteau d’anniversaire dans la salle à manger">
+    <div class="n2art-cap"><b>Le Gros Gâteau</b><span>Niveau 2 · 20 : 00</span></div>
+  </div>
+</div>
+
+<!-- =====================================================================
+     NIVEAU 3 « Les bocaux de Mamie » — interface de jeu (ajout v5.3)
+     ===================================================================== -->
+<div id="n3" class="hid" aria-live="polite">
+  <div id="n3hud">
+    <div class="n3-pill"><span class="n3-lab" id="n3lab">Manche</span><b id="n3r">1</b><span class="n3-of" id="n3of">/4</span></div>
+    <div class="n3-pill n3-parts"><span>Parts <b id="n3parts">0</b></span></div>
+    <div class="n3-pill n3-candles" id="n3candles" title="Bougies de rembobinage"></div>
+  </div>
+
+  <div id="n3banner" aria-hidden="true"></div>
+  <div id="n3ghost" class="hid"></div>
+
+  <div id="n3jars" class="hid">
+    <button id="n3j-makroud" class="n3jar makroud" aria-label="Prendre un makroud, deux parts">
+      <span class="n3jar-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><ellipse cx="24" cy="30" rx="15" ry="11" fill="currentColor" opacity=".9"/><path d="M11 30q13-9 26 0" stroke="#3B2A1A" stroke-width="2" fill="none" opacity=".5"/><circle cx="19" cy="27" r="1.6" fill="#FFF4DE"/><circle cx="27" cy="31" r="1.6" fill="#FFF4DE"/><circle cx="30" cy="25" r="1.6" fill="#FFF4DE"/><path d="M9 20h30v4H9z" fill="currentColor"/></svg></span>
+      <span class="n3jar-txt"><b>Makroud</b><small>2 parts</small></span>
+    </button>
+    <button id="n3j-biscuits" class="n3jar biscuits" aria-label="Prendre un biscuit, une part">
+      <span class="n3jar-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="26" r="14" fill="currentColor" opacity=".9"/><circle cx="19" cy="21" r="2" fill="#3B2A1A" opacity=".45"/><circle cx="29" cy="24" r="2" fill="#3B2A1A" opacity=".45"/><circle cx="23" cy="31" r="2" fill="#3B2A1A" opacity=".45"/><circle cx="31" cy="32" r="1.6" fill="#3B2A1A" opacity=".45"/></svg></span>
+      <span class="n3jar-txt"><b>Biscuits</b><small>1 part</small></span>
+    </button>
+    <button id="n3j-baklawa" class="n3jar baklawa" aria-label="Prendre un baklawa, trois parts">
+      <span class="n3jar-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 12 40 26 24 40 8 26Z" fill="currentColor" opacity=".9"/><path d="M24 18 33 26 24 34 15 26Z" fill="#FFF4DE" opacity=".45"/><circle cx="24" cy="26" r="3" fill="#3B2A1A" opacity=".4"/></svg></span>
+      <span class="n3jar-txt"><b>Baklawa</b><small>3 parts</small></span>
+    </button>
+  </div>
+  <p id="n3hint" class="hid">Mamie surveille un seul bocal. À toi de deviner lequel.</p>
+
+  <div id="n3result" class="hid">
+    <div id="n3res-gain"></div>
+    <p id="n3res-txt"></p>
+    <div class="n3res-row">
+      <button id="n3res-go">Continuer</button>
+      <button id="n3res-rw" class="gl2">⏪ Rembobiner <small>(6)</small></button>
+    </div>
+  </div>
+
+  <div id="n3dist" class="hid">
+    <h3 id="n3dist-title">Répartis les 10 jetons</h3>
+    <p id="n3dist-sub">Mamie parie sur le bocal le plus chargé.</p>
+    <div class="n3d-row" data-k="makroud"><span class="n3d-name">Makroud</span><button id="n3d-makroud-minus" aria-label="Retirer un jeton">−</button><b id="n3d-makroud">4</b><button id="n3d-makroud-plus" aria-label="Ajouter un jeton">+</button></div>
+    <div class="n3d-row" data-k="biscuits"><span class="n3d-name">Biscuits</span><button id="n3d-biscuits-minus" aria-label="Retirer un jeton">−</button><b id="n3d-biscuits">3</b><button id="n3d-biscuits-plus" aria-label="Ajouter un jeton">+</button></div>
+    <div class="n3d-row" data-k="baklawa"><span class="n3d-name">Baklawa</span><button id="n3d-baklawa-minus" aria-label="Retirer un jeton">−</button><b id="n3d-baklawa">3</b><button id="n3d-baklawa-plus" aria-label="Ajouter un jeton">+</button></div>
+    <p id="n3dist-total">10 / 10</p>
+    <p id="n3dist-expl"></p>
+    <div id="n3dist-presets">
+      <button data-p="6/0/4">6 / 0 / 4</button>
+      <button data-p="5/1/4">5 / 1 / 4</button>
+      <button data-p="4/3/3">4 / 3 / 3</button>
+      <button data-p="4/4/2">4 / 4 / 2</button>
+    </div>
+    <button id="n3dist-go">Poser les jetons</button>
+  </div>
+
+  <div id="n3fx" aria-hidden="true"></div>
+
+  <div id="n3art" class="hid" aria-hidden="true">
+    <img class="n3art-img" src="assets/n3/ouverture-niveau3.jpg" alt="Mamie Renarde devant l’étagère aux bocaux lumineux, dans la cuisine"
+      onerror="this.style.display='none';var s=this.nextElementSibling;if(s)s.style.display='block';">
+    <div class="n3art-svg"></div>
+    <div class="n3art-cap"><b>Les Bocaux de Mamie</b><span>Niveau 3 · 20 : 00</span></div>
+  </div>
+</div>
+
+<!-- =====================================================================
+     NIVEAU 4 « Le couloir étroit » — interface de jeu (ajout v5.6)
+     ===================================================================== -->
+<div id="n4" class="hid" aria-live="polite">
+  <div id="n4hud">
+    <div class="n4-pill"><span class="n4-lab">Série</span><b id="n4serie">A</b><span class="n4-of" id="n4of">· 1 / 4</span></div>
+    <div class="n4-pill n4-parts"><span>Parts <b id="n4parts">0</b></span></div>
+    <button id="n4mode" class="n4-pill n4-mode" title="Changer de plateaux"><span class="n4-mode-ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="9" ry="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 15V9M17 15V9M12 15v-4" stroke="currentColor" stroke-width="1.4" opacity=".6"/></svg></span>
+      <span class="n4-mode-txt">Plateaux <b>verre</b></span></button>
+  </div>
+
+  <div id="n4banner" aria-hidden="true"></div>
+  <div id="n4ghost" class="hid"></div>
+
+  <div id="n4choices" class="hid">
+    <button id="n4go" class="n4btn n4btn-go" aria-label="Foncer dans le couloir">
+      <span class="n4ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 24h24M24 14l10 10-10 10" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 14h8M8 34h8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg></span>
+      <span class="n4txt"><b>Foncer</b><small>avancer coûte que coûte</small></span>
+    </button>
+    <button id="n4cede" class="n4btn n4btn-cede" aria-label="Céder le passage à Karim">
+      <span class="n4ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M40 24H16M24 14L14 24l10 10" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 14h-8M40 34h-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg></span>
+      <span class="n4txt"><b>Céder</b><small>reculer d’un pas</small></span>
+    </button>
+    <button id="n4phones" class="n4btn n4btn-phones hid" aria-label="Mettre les écouteurs">
+      <span class="n4ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M10 30V24a14 14 0 0128 0v6" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><rect x="5" y="27" width="9" height="14" rx="4" fill="currentColor"/><rect x="34" y="27" width="9" height="14" rx="4" fill="currentColor"/><circle cx="9.5" cy="34" r="1.6" fill="#2B1B3D" opacity=".55"/><circle cx="38.5" cy="34" r="1.6" fill="#2B1B3D" opacity=".55"/></svg></span>
+      <span class="n4txt"><b>Écouteurs</b><small>s’engager pour de bon</small></span>
+    </button>
+  </div>
+  <p id="n4hint" class="hid">Un seul passe. Devine qui.</p>
+
+  <div id="n4result" class="hid">
+    <div id="n4res-delta"></div>
+    <p id="n4res-txt"></p>
+    <div class="n4res-row">
+      <button id="n4res-go">Continuer</button>
+    </div>
+  </div>
+
+  <div id="n4fx" aria-hidden="true"></div>
+
+  <div id="n4art" class="hid" aria-hidden="true">
+    <img class="n4art-img" src="assets/n4/ouverture-niveau4.jpg" alt="Le couloir de la maison : Sami d’un côté, Karim de l’autre, chacun son plateau de verres">
+    <div class="n4art-cap"><b>Le Couloir Étroit</b><span>Niveau 4 · 20 : 00</span></div>
+  </div>
+</div>
+
+<!-- =====================================================================
+     NIVEAU 5 « L'Addition » — trois épreuves, aucune aide
+     ===================================================================== -->
+<div id="n5" class="hid" aria-live="polite">
+  <div id="n5hud">
+    <div class="n5-pill"><span class="n5-lab">Épisode</span><b id="n5ep">1</b><span class="n5-epname" id="n5epname">Le Menu</span></div>
+    <div class="n5-pill n5-parts"><span>Parts <b id="n5parts">0</b></span></div>
+    <div id="n5dots" aria-hidden="true"><i class="now"></i><i></i><i></i></div>
+  </div>
+
+  <div id="n5banner" aria-hidden="true"></div>
+
+  <div id="n5choices" class="hid"></div>
+
+  <div id="n5result" class="hid">
+    <div id="n5res-title"></div>
+    <p id="n5res-txt"></p>
+    <button id="n5res-go">Continuer</button>
+  </div>
+
+  <div id="n5fx" aria-hidden="true"></div>
+
+  <div id="n5art" class="hid" aria-hidden="true">
+    <img class="n5art-img" src="assets/n5/ouverture-niveau5.jpg" alt="Le restaurant à vingt heures : la famille Renard autour d’une grande table, le serveur, et l’horloge magique au mur">
+    <div class="n5art-cap"><b>L’Addition</b><span>Niveau 5 · 20 : 00</span><em>Le temps ne rembobine plus.</em></div>
+  </div>
+</div>
+
+<div id="title" class="ov"><svg id="ts" class="bgs" viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+ <div id="tools"><button id="mt" class="gl2"></button><button id="vo" class="gl2">🎙 Voix</button><button id="st" class="gl2">🎬 Studio voix</button><button id="fs" class="gl2">Plein écran</button></div>
+ <svg class="orn" viewBox="0 0 400 30"><path d="M0,15H170M230,15H400" stroke="#FFDF6B" stroke-width="2.5" stroke-linecap="round"/><g transform="translate(200,17) scale(.5)"><circle r="34" fill="#F4B942"/><circle r="27" fill="#FFF4DE"/><path d="M0,0V-18M0,0L14,8" stroke="#3B2A1A" stroke-width="4" stroke-linecap="round"/></g></svg>
+ <h1 class="logo"><b>LE DÎNER</b><span>QUI NE FINIT JAMAIS</span></h1>
+ <p class="sub">Un conte de famille, en boucle.</p>
+ <div class="row" style="flex-direction:column;align-items:center;margin-top:.6em"><button id="go" class="big"></button><button id="rm" class="gl2"></button></div>
+ <p class="sub">🎧 Avec le son, c’est mieux.</p></div>
+
+<div id="end" class="ov hid"><h1>Choisis une salle</h1><div id="rooms"></div><p id="msg">Pour briser la boucle, Sami devra comprendre sa famille.</p>
+ <div class="row"><button id="re">Rejouer l’intro</button><button id="bk" class="gl2">Menu</button><button id="vst" class="gl2">📊 Statistiques</button><button id="ve" class="gl2">🎙 Voix</button><button id="vp" class="gl2">Aperçu victoire</button></div></div>
+
+<!-- Écran de victoire : contenu injecté par VICTOIRE.show() -->
+<div id="vic" class="ov hid"><div class="panel"><svg id="vf" viewBox="-52 -70 104 104"></svg>
+ <h1 id="vt">Silence doré !</h1><div id="stars"></div><p id="vsub"></p>
+ <div id="vstats"></div>
+ <div class="row"><button id="vn">Salle suivante</button><button id="vr" class="gl2">Salles</button></div></div></div>
+
+<!-- Carnet de bord / statistiques du joueur -->
+<div id="stats" class="ov hid"><div class="panel vp"><h1>Le carnet de bord</h1>
+ <p class="sub" style="font-size:.8em">Ce que le jeu a mesuré, niveau par niveau. Aucune formule, aucun jargon : juste ce que Sami a fait.</p>
+ <div id="statbody"></div>
+ <div class="row"><button id="stx">Fermer</button><button id="str" class="gl2">Réinitialiser</button></div></div></div>
+
+<!-- =====================================================================
+     CINÉMATIQUE DE FIN + RANGS + GÉNÉRIQUE (finale.js)
+     ===================================================================== -->
+<div id="fin" class="hid" aria-live="polite">
+  <div id="fin-cine">
+    <img class="fin-img" src="assets/n5/finale.jpg" alt="Mamie souffle ses bougies : la famille Renard sourit autour de la table, l’horloge magique repart, des particules lumineuses flottent dans la salle">
+    <div id="fin-particles" aria-hidden="true"></div>
+    <div id="fin-clock" aria-hidden="true">
+      <svg viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="45" fill="none" stroke="#8A5A2B" stroke-width="3" opacity=".6"/>
+        <g class="fin-hand fin-h"><line x1="50" y1="50" x2="50" y2="24" stroke="#3B2A1A" stroke-width="5" stroke-linecap="round"/></g>
+        <g class="fin-hand fin-m"><line x1="50" y1="50" x2="50" y2="15" stroke="#D94A4A" stroke-width="3.4" stroke-linecap="round"/></g>
+        <circle cx="50" cy="50" r="4" fill="#3B2A1A"/>
+      </svg>
+    </div>
+    <div id="fin-lines">
+      <p class="fin-line" id="fin-l1">Je voulais que vous appreniez</p>
+      <p class="fin-line" id="fin-l2">à vous parler.</p>
+    </div>
+    <div id="fin-title"><b>🦊 FIN</b><span>Le temps recommence à avancer.</span></div>
+    <div id="fin-cf" aria-hidden="true"></div>
+  </div>
+  <div id="fin-ranks" class="hid"></div>
+  <div id="fin-credits" class="hid"></div>
+</div>
+
+<div id="card" class="ov hid"><h1 id="ct"></h1></div>
+<div id="voices" class="ov hid"><div class="panel vp"><h1>Voix des personnages</h1><p class="sub" style="font-size:.8em">Chaque personnage est joué par une vraie voix de comédien, réenregistrée puis transformée en voix de cartoon (hauteur, formants, grain, reverb) : rires, soupirs, sursauts et répliques sur mesure. Le mode « Voix cartoon » reste disponible pour comparer, et le studio 🎬 permet d’écouter chaque émotion.</p><div id="vl"></div><label class="sub" style="font-size:.85em;display:block">Vitesse de parole <input type="range" id="vs" min=".8" max="1.3" step=".05" value="1"></label><label class="sub" style="font-size:.85em;cursor:pointer"><input type="checkbox" id="vb"> Ajouter de petits bips par-dessus la voix</label><div class="row"><button id="vx">Fermer</button></div></div></div>
+<div id="gate" class="ov"><svg viewBox="0 0 60 90"><circle cx="30" cy="48" r="28" fill="url(#gHalo)"/><path d="M30,2V14" stroke="#FFF4DE" stroke-width="3"/><rect x="16" y="14" width="28" height="7" rx="3" fill="#7A4EAB"/><rect x="18" y="21" width="24" height="40" rx="8" fill="#F4B942"/><rect x="23" y="27" width="14" height="28" rx="6" fill="#FFF0B0"/><rect x="16" y="61" width="28" height="7" rx="3" fill="#7A4EAB"/></svg><p>Touchez pour entrer</p></div>
+</div>
+<script src="progression.js?v=5.9"></script>
+<script src="lexique.js"></script>
+<script src="audio.js"></script>
+<script src="voices.js"></script>
+<script src="voix-off/durees.js?v=6.1"></script>
+<script src="voix-off/react/durees.js?v=5.9"></script>
+<script src="voix-off.js?v=5.2"></script>
+<script src="script.js?v=5.2"></script>
+<!-- Niveau 2 : données, décor, audio, moteur, navigation -->
+<script src="dialogues-n2.js?v=5.2"></script>
+<script src="decor-n2.js?v=5.2"></script>
+<script src="audio-n2.js?v=5.2"></script>
+<script src="niveau2.js?v=5.2"></script>
+<!-- Niveau 3 : données, décor, audio, moteur, navigation -->
+<script src="dialogues-n3.js?v=5.5"></script>
+<script src="decor-n3.js?v=5.5"></script>
+<script src="audio-n3.js?v=5.5"></script>
+<script src="niveau3.js?v=5.9"></script>
+<!-- Niveau 4 : données, décor, audio, moteur, navigation -->
+<script src="dialogues-n4.js?v=5.9"></script>
+<script src="decor-n4.js?v=5.9"></script>
+<script src="audio-n4.js?v=5.9"></script>
+<script src="niveau4.js?v=5.9"></script>
+<!-- Niveau 5 : données, décor, audio, moteur, cinématique de fin -->
+<script src="dialogues-n5.js?v=6.0"></script>
+<script src="decor-n5.js?v=6.0"></script>
+<script src="audio-n5.js?v=6.0"></script>
+<script src="niveau5.js?v=6.0"></script>
+<script src="finale.js?v=6.1"></script>
+<script src="niveaux.js?v=6.0"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="Le couloir étroit">
+  <defs>
+    <linearGradient id="v4WallL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5A3020"/><stop offset="1" stop-color="#A85C3A"/>
+    </linearGradient>
+    <linearGradient id="v4WallR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#5A3020"/><stop offset="1" stop-color="#A85C3A"/>
+    </linearGradient>
+    <linearGradient id="v4Floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6A3A2A"/><stop offset="1" stop-color="#3A1F16"/>
+    </linearGradient>
+    <linearGradient id="v4Carpet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6B1F2B"/><stop offset="1" stop-color="#A83A46"/>
+    </linearGradient>
+    <radialGradient id="v4Glow">
+      <stop offset="0" stop-color="#FFDF6B" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#FFDF6B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="v4DoorGlow">
+      <stop offset="0" stop-color="#FFC857" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFC857" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="v4Warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB870" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="v4Glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFF4DE" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#CFEAF2" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#FFF4DE" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fond -->
+  <rect width="200" height="120" fill="#2A1712"/>
+
+  <!-- plafond -->
+  <polygon points="0,0 200,0 112,26 88,26" fill="#3A2119"/>
+  <path d="M0,0 L88,26 M28,0 L93,26 M56,0 L98,26 M84,0 L103,26 M112,0 L108,26 M140,0 L113,26 M168,0 L118,26 M196,0 L123,26"
+        stroke="#24120C" stroke-width="2" opacity=".8"/>
+
+  <!-- murs -->
+  <polygon points="0,0 88,26 88,80 0,120" fill="url(#v4WallL)"/>
+  <polygon points="200,0 112,26 112,80 200,120" fill="url(#v4WallR)"/>
+
+  <!-- lambris -->
+  <polygon points="0,96 88,68 88,80 0,120" fill="#7A4A2A"/>
+  <polygon points="200,96 112,68 112,80 200,120" fill="#7A4A2A"/>
+
+  <!-- sol -->
+  <polygon points="0,120 200,120 112,80 88,80" fill="url(#v4Floor)"/>
+  <path d="M0,120 L88,80 M40,120 L92,80 M80,120 L96,80 M120,120 L104,80 M160,120 L108,80 M200,120 L112,80"
+        stroke="#4A2418" stroke-width="1" opacity=".55"/>
+
+  <!-- tapis -->
+  <polygon points="52,120 148,120 108,80 92,80" fill="url(#v4Carpet)"/>
+  <path d="M56,120 L92,80 M144,120 L108,80" stroke="#F4B942" stroke-width="1.2" opacity=".6"/>
+  <path d="M70,120 L96,80 M130,120 L104,80" stroke="#E0A862" stroke-width=".8" opacity=".5"/>
+
+  <!-- porte du fond -->
+  <rect x="88" y="46" width="24" height="34" rx="1.5" fill="#3A1F16"/>
+  <rect x="90" y="48" width="20" height="32" rx="1" fill="#5A2F22"/>
+  <rect x="92" y="50" width="7" height="12" fill="#4A2418"/>
+  <rect x="101" y="50" width="7" height="12" fill="#4A2418"/>
+  <rect x="92" y="65" width="7" height="12" fill="#4A2418"/>
+  <rect x="101" y="65" width="7" height="12" fill="#4A2418"/>
+  <circle cx="107" cy="64" r="1.2" fill="#F4B942"/>
+  <rect x="87" y="79" width="26" height="1.6" fill="#F4B942" opacity=".85"/>
+  <circle cx="100" cy="62" r="26" fill="url(#v4DoorGlow)"/>
+
+  <!-- portraits -->
+  <g>
+    <rect x="8" y="30" width="18" height="14" rx="1" fill="#8A5A2B" stroke="#5A2F22" stroke-width="1"/>
+    <rect x="10" y="32" width="14" height="10" fill="#2A1B3D"/>
+    <circle cx="17" cy="36" r="3" fill="#D99A64"/>
+    <polygon points="14,34 15,30 17,33" fill="#D99A64"/>
+    <polygon points="20,34 19,30 17,33" fill="#D99A64"/>
+  </g>
+  <g>
+    <rect x="30" y="42" width="13" height="10" rx="1" fill="#8A5A2B" stroke="#5A2F22" stroke-width="1"/>
+    <rect x="31.5" y="43.5" width="10" height="7" fill="#2A1B3D"/>
+    <circle cx="36.5" cy="46.5" r="2.2" fill="#C98A5A"/>
+  </g>
+  <g>
+    <rect x="174" y="30" width="18" height="14" rx="1" fill="#8A5A2B" stroke="#5A2F22" stroke-width="1"/>
+    <rect x="176" y="32" width="14" height="10" fill="#2A1B3D"/>
+    <circle cx="183" cy="36" r="3" fill="#E8B27A"/>
+    <polygon points="180,34 181,30 183,33" fill="#E8B27A"/>
+    <polygon points="186,34 185,30 183,33" fill="#E8B27A"/>
+  </g>
+  <g>
+    <rect x="157" y="42" width="13" height="10" rx="1" fill="#8A5A2B" stroke="#5A2F22" stroke-width="1"/>
+    <rect x="158.5" y="43.5" width="10" height="7" fill="#2A1B3D"/>
+    <circle cx="163.5" cy="46.5" r="2.2" fill="#B06A3A"/>
+  </g>
+
+  <!-- lampes murales -->
+  <g>
+    <circle cx="24" cy="52" r="20" fill="url(#v4Glow)" opacity=".55"/>
+    <path d="M16,46 h8" stroke="#5A2F22" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M24,46 l4,0 l-1,4 h-4Z" fill="#F4B942" stroke="#8A5A2B" stroke-width=".8"/>
+    <ellipse cx="26" cy="50" rx="3" ry="1" fill="#FFF0B0"/>
+  </g>
+  <g>
+    <circle cx="176" cy="52" r="20" fill="url(#v4Glow)" opacity=".55"/>
+    <path d="M184,46 h-8" stroke="#5A2F22" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M176,46 l-4,0 l1,4 h4Z" fill="#F4B942" stroke="#8A5A2B" stroke-width=".8"/>
+    <ellipse cx="174" cy="50" rx="3" ry="1" fill="#FFF0B0"/>
+  </g>
+
+  <!-- lanterne -->
+  <g>
+    <circle cx="100" cy="20" r="16" fill="url(#v4Glow)" opacity=".6"/>
+    <path d="M100,6 v6" stroke="#4A2418" stroke-width="1.4"/>
+    <path d="M95,12 h10 l2,7 h-14Z" fill="#C98A46" stroke="#5A2F22" stroke-width="1"/>
+    <circle cx="100" cy="17" r="1.6" fill="#FFDF6B"/>
+  </g>
+
+  <!-- ombres -->
+  <ellipse cx="46" cy="112" rx="26" ry="5" fill="#2A1008" opacity=".45"/>
+  <ellipse cx="154" cy="112" rx="26" ry="5" fill="#2A1008" opacity=".45"/>
+
+  <!-- Sami (gauche) -->
+  <g transform="translate(46,110)">
+    <path d="M-8,-22 q0,-6 8,-6 q8,0 8,6 l0,10 l-16,0Z" fill="#E8742A"/>
+    <circle cx="0" cy="-32" r="9" fill="#E8742A"/>
+    <polygon points="-8,-38 -7,-50 -2,-40" fill="#E8742A"/>
+    <polygon points="8,-38 7,-50 2,-40" fill="#E8742A"/>
+    <ellipse cx="0" cy="-30" rx="7" ry="5.4" fill="#FFE0C2"/>
+    <circle cx="-3" cy="-32" r="1.2" fill="#3B2A1A"/>
+    <circle cx="3" cy="-32" r="1.2" fill="#3B2A1A"/>
+    <circle cx="0" cy="-27.5" r="1.2" fill="#3B2A1A"/>
+    <!-- plateau -->
+    <ellipse cx="14" cy="-18" rx="13" ry="3.4" fill="#E7EDF0"/>
+    <ellipse cx="14" cy="-19" rx="13" ry="3.4" fill="#C9D3D9"/>
+    <g fill="url(#v4Glass)" stroke="#8FB9C6" stroke-width=".5">
+      <path d="M6,-19 l.6,-6 h2.2 l.6,6Z"/>
+      <path d="M11,-19 l.6,-6 h2.2 l.6,6Z"/>
+      <path d="M16,-19 l.6,-6 h2.2 l.6,6Z"/>
+      <path d="M21,-19 l.6,-6 h2.2 l.6,6Z"/>
+    </g>
+  </g>
+
+  <!-- Karim (droite) -->
+  <g transform="translate(154,110) scale(-1,1)">
+    <path d="M-8,-22 q0,-6 8,-6 q8,0 8,6 l0,10 l-16,0Z" fill="#F08A2A"/>
+    <circle cx="0" cy="-32" r="9" fill="#F08A2A"/>
+    <polygon points="-8,-38 -7,-50 -2,-40" fill="#F08A2A"/>
+    <polygon points="8,-38 7,-50 2,-40" fill="#F08A2A"/>
+    <ellipse cx="0" cy="-30" rx="7" ry="5.4" fill="#FFE0C2"/>
+    <circle cx="-3" cy="-32" r="1.2" fill="#3B2A1A"/>
+    <circle cx="3" cy="-32" r="1.2" fill="#3B2A1A"/>
+    <path d="M-3,-27 q3,2 6,0" stroke="#3B2A1A" stroke-width="1" fill="none" stroke-linecap="round"/>
+    <ellipse cx="14" cy="-18" rx="13" ry="3.4" fill="#E7EDF0"/>
+    <ellipse cx="14" cy="-19" rx="13" ry="3.4" fill="#C9D3D9"/>
+    <g fill="url(#v4Glass)" stroke="#8FB9C6" stroke-width=".5">
+      <path d="M6,-19 l.6,-6 h2.2 l.6,6Z"/>
+      <path d="M11,-19 l.6,-6 h2.2 l.6,6Z"/>
+      <path d="M16,-19 l.6,-6 h2.2 l.6,6Z"/>
+      <path d="M21,-19 l.6,-6 h2.2 l.6,6Z"/>
+    </g>
+  </g>
+
+  <!-- poussière -->
+  <g fill="#FFE9A0" opacity=".55">
+    <circle cx="34" cy="30" r=".8"/><circle cx="66" cy="58" r=".6"/><circle cx="120" cy="34" r=".7"/>
+    <circle cx="146" cy="66" r=".8"/><circle cx="88" cy="94" r=".6"/><circle cx="112" cy="88" r=".7"/>
+  </g>
+
+  <!-- lumière chaude -->
+  <rect width="200" height="120" fill="url(#v4Warm)"/>
+  <!-- vignettage -->
+  <rect width="200" height="120" fill="none" stroke="#1A0A05" stroke-width="14" opacity=".35"/>
+</svg>

@@ -1,0 +1,245 @@
+[
+ {
+  "n": 0,
+  "id": "intro_01",
+  "who": "N",
+  "text": "Il était une fois une famille de renards. Ce soir-là, Mamie Renarde fêtait ses quatre-vingt-dix ans. Le dîner, c’était à vingt heures. Pile.",
+  "kind": "walk",
+  "hold": 300,
+  "cap": "19 h 56 · Chez les Renard"
+ },
+ {
+  "n": 1,
+  "id": "intro_02",
+  "who": "Sami",
+  "text": "Oh là là… dix-neuf heures cinquante-six ! Mamie va me tuer.",
+  "kind": "walk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 2,
+  "id": "intro_03",
+  "who": "Sami",
+  "text": "Allez, courage. Les lanternes sont allumées, ça sent la cannelle… j’ai peut-être encore une chance.",
+  "kind": "walk",
+  "hold": 900,
+  "cap": ""
+ },
+ {
+  "n": 3,
+  "id": "intro_04",
+  "who": "Karim",
+  "text": "Alors, il est prêt, ce gâteau ? Dis-moi qu’il est prêt !",
+  "kind": "win",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 4,
+  "id": "intro_05",
+  "who": "Sara",
+  "text": "Karim, c’est la troisième fois en cinq minutes.",
+  "kind": "win",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 5,
+  "id": "intro_06",
+  "who": "Karim",
+  "text": "Un gâteau tout seul, c’est un gâteau en danger. Moi, je le surveille, c’est tout.",
+  "kind": "win",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 6,
+  "id": "intro_07",
+  "who": "Sara",
+  "text": "Hmm. Je note. Page douze : « Karim, très constant dans l’effort. »",
+  "kind": "win",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 7,
+  "id": "intro_08",
+  "who": "Karim",
+  "text": "Hé ! C’est un compliment, ça ?",
+  "kind": "win",
+  "hold": 500,
+  "cap": ""
+ },
+ {
+  "n": 8,
+  "id": "intro_09",
+  "who": "Mamie",
+  "text": "Doucement, mes petits. On attend Sami. Une famille, ça mange ensemble.",
+  "kind": "win",
+  "hold": 700,
+  "cap": ""
+ },
+ {
+  "n": 9,
+  "id": "intro_10",
+  "who": "Mamie",
+  "text": "Alors ? On est tous là ?",
+  "kind": "room",
+  "hold": 0,
+  "cap": "La salle à manger"
+ },
+ {
+  "n": 10,
+  "id": "intro_11",
+  "who": "Sara",
+  "text": "Presque. Il manque Sami. Il arrive toujours cinq minutes avant la fin du monde, celui-là.",
+  "kind": "room",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 11,
+  "id": "intro_12",
+  "who": "Sami",
+  "text": "Me voilà, me voilà ! Pas de panique !",
+  "kind": "enter",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 12,
+  "id": "intro_13",
+  "who": "Karim",
+  "text": "Sami ! Assieds-toi vite, le gâteau commence à me regarder bizarrement.",
+  "kind": "enter",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 13,
+  "id": "intro_14",
+  "who": "N",
+  "text": "Karim éclate de rire. Sara relève le nez de son carnet.",
+  "kind": "enter",
+  "hold": 500,
+  "cap": ""
+ },
+ {
+  "n": 14,
+  "id": "intro_15",
+  "who": "Sami",
+  "text": "Désolé… je suis passé par le chemin des lanternes. Il y avait plein de lucioles, vous auriez dû voir ça.",
+  "kind": "enter",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 15,
+  "id": "intro_16",
+  "who": "Mamie",
+  "text": "Ce n’est pas grave, mon grand. Tu arrives juste à temps.",
+  "kind": "enter",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 16,
+  "id": "intro_17",
+  "who": "N",
+  "text": "Sur la poitrine de Mamie, la vieille montre se met à briller…",
+  "kind": "enter",
+  "hold": 1000,
+  "cap": ""
+ },
+ {
+  "n": 17,
+  "id": "intro_18",
+  "who": "Sara",
+  "text": "Vous avez vu ? Elle brille. Et elle tourne beaucoup trop vite.",
+  "kind": "enter",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 18,
+  "id": "intro_19",
+  "who": "Sami",
+  "text": "Quoi ? Vu quoi ?",
+  "kind": "enter",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 19,
+  "id": "intro_20",
+  "who": "Mamie",
+  "text": "Oh… déjà ? Je croyais avoir encore un peu de temps.",
+  "kind": "enter",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 20,
+  "id": "intro_21",
+  "who": "N",
+  "text": "Tic… tac… tic… Vingt heures.",
+  "kind": "clk",
+  "hold": 1400,
+  "cap": "20 : 00"
+ },
+ {
+  "n": 21,
+  "id": "intro_22",
+  "who": "N",
+  "text": "BOUM !",
+  "kind": "loop",
+  "hold": 0,
+  "cap": "Le temps se rembobine…"
+ },
+ {
+  "n": 22,
+  "id": "intro_23",
+  "who": "Mamie",
+  "text": "Alors… on est… tous là… ?",
+  "kind": "loop",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 23,
+  "id": "intro_24",
+  "who": "Sami",
+  "text": "…Hein ?",
+  "kind": "back",
+  "hold": 0,
+  "cap": "Dehors. De nouveau."
+ },
+ {
+  "n": 24,
+  "id": "intro_25",
+  "who": "Sami",
+  "text": "Attends. Je viens d’arriver, là.",
+  "kind": "back",
+  "hold": 0,
+  "cap": ""
+ },
+ {
+  "n": 25,
+  "id": "intro_26",
+  "who": "Sami",
+  "text": "Les lanternes, la porte, la cannelle… tout recommence.",
+  "kind": "back",
+  "hold": 500,
+  "cap": ""
+ },
+ {
+  "n": 26,
+  "id": "intro_27",
+  "who": "N",
+  "text": "Le dîner ne finira jamais. Sauf si Sami comprend enfin sa famille.",
+  "kind": "back",
+  "hold": 900,
+  "cap": ""
+ }
+]

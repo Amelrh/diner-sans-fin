@@ -1,0 +1,482 @@
+{
+ "Sami_laugh": {
+  "who": "Sami",
+  "kind": "laugh",
+  "dur": 0.627,
+  "text": "Hi hi hi !"
+ },
+ "Sami_chuckle": {
+  "who": "Sami",
+  "kind": "chuckle",
+  "dur": 0.836,
+  "text": "Hé hé hé."
+ },
+ "Sami_gasp": {
+  "who": "Sami",
+  "kind": "gasp",
+  "dur": 0.627,
+  "text": "Oh !"
+ },
+ "Sami_oh": {
+  "who": "Sami",
+  "kind": "oh",
+  "dur": 0.94,
+  "text": "Oh là là !"
+ },
+ "Sami_huh": {
+  "who": "Sami",
+  "kind": "huh",
+  "dur": 0.522,
+  "text": "Hein ?"
+ },
+ "Sami_think": {
+  "who": "Sami",
+  "kind": "think",
+  "dur": 0.81,
+  "text": "Hmm…"
+ },
+ "Sami_hum": {
+  "who": "Sami",
+  "kind": "hum",
+  "dur": 1.463,
+  "text": "Hmmm…"
+ },
+ "Sami_win": {
+  "who": "Sami",
+  "kind": "win",
+  "dur": 1.515,
+  "text": "Youpi, youpi !"
+ },
+ "Sami_sad": {
+  "who": "Sami",
+  "kind": "sad",
+  "dur": 1.28,
+  "text": "Oh non, non…"
+ },
+ "Sami_sigh": {
+  "who": "Sami",
+  "kind": "sigh",
+  "dur": 1.176,
+  "text": "Pff…"
+ },
+ "Sami_tsk": {
+  "who": "Sami",
+  "kind": "tsk",
+  "dur": 1.019,
+  "text": "Tss."
+ },
+ "Sami_yum": {
+  "who": "Sami",
+  "kind": "yum",
+  "dur": 1.593,
+  "text": "Miam miam !"
+ },
+ "Sami_gulp": {
+  "who": "Sami",
+  "kind": "gulp",
+  "dur": 0.81,
+  "text": "Gulp."
+ },
+ "Sami_panic": {
+  "who": "Sami",
+  "kind": "panic",
+  "dur": 1.463,
+  "text": "Aah ! Aah !"
+ },
+ "Sami_giggle": {
+  "who": "Sami",
+  "kind": "giggle",
+  "dur": 0.575,
+  "text": "Hi hi !"
+ },
+ "Sami_scoff": {
+  "who": "Sami",
+  "kind": "scoff",
+  "dur": 1.698,
+  "text": "Pff, ouais."
+ },
+ "Sara_laugh": {
+  "who": "Sara",
+  "kind": "laugh",
+  "dur": 0.47,
+  "text": "Ha ha."
+ },
+ "Sara_chuckle": {
+  "who": "Sara",
+  "kind": "chuckle",
+  "dur": 0.784,
+  "text": "Hé hé hé."
+ },
+ "Sara_gasp": {
+  "who": "Sara",
+  "kind": "gasp",
+  "dur": 0.34,
+  "text": "Oh !"
+ },
+ "Sara_oh": {
+  "who": "Sara",
+  "kind": "oh",
+  "dur": 1.071,
+  "text": "Oh là là !"
+ },
+ "Sara_huh": {
+  "who": "Sara",
+  "kind": "huh",
+  "dur": 0.888,
+  "text": "Hein ? Vraiment ?"
+ },
+ "Sara_think": {
+  "who": "Sara",
+  "kind": "think",
+  "dur": 0.47,
+  "text": "Hmm…"
+ },
+ "Sara_hum": {
+  "who": "Sara",
+  "kind": "hum",
+  "dur": 1.071,
+  "text": "Hmmm…"
+ },
+ "Sara_win": {
+  "who": "Sara",
+  "kind": "win",
+  "dur": 0.705,
+  "text": "Youpi !"
+ },
+ "Sara_sad": {
+  "who": "Sara",
+  "kind": "sad",
+  "dur": 0.522,
+  "text": "Oh… non."
+ },
+ "Sara_sigh": {
+  "who": "Sara",
+  "kind": "sigh",
+  "dur": 0.705,
+  "text": "Pff…"
+ },
+ "Sara_tsk": {
+  "who": "Sara",
+  "kind": "tsk",
+  "dur": 1.254,
+  "text": "Tss, tss."
+ },
+ "Sara_yum": {
+  "who": "Sara",
+  "kind": "yum",
+  "dur": 0.444,
+  "text": "Miam !"
+ },
+ "Sara_gulp": {
+  "who": "Sara",
+  "kind": "gulp",
+  "dur": 0.575,
+  "text": "Gulp."
+ },
+ "Sara_panic": {
+  "who": "Sara",
+  "kind": "panic",
+  "dur": 0.418,
+  "text": "Aah !"
+ },
+ "Sara_giggle": {
+  "who": "Sara",
+  "kind": "giggle",
+  "dur": 0.496,
+  "text": "Hi hi."
+ },
+ "Sara_scoff": {
+  "who": "Sara",
+  "kind": "scoff",
+  "dur": 1.384,
+  "text": "Pff. Sérieux ?"
+ },
+ "Karim_laugh": {
+  "who": "Karim",
+  "kind": "laugh",
+  "dur": 0.993,
+  "text": "Ha ha ha ha !"
+ },
+ "Karim_chuckle": {
+  "who": "Karim",
+  "kind": "chuckle",
+  "dur": 0.967,
+  "text": "Hé hé hé."
+ },
+ "Karim_gasp": {
+  "who": "Karim",
+  "kind": "gasp",
+  "dur": 0.653,
+  "text": "Oh !"
+ },
+ "Karim_oh": {
+  "who": "Karim",
+  "kind": "oh",
+  "dur": 1.62,
+  "text": "Oh là là !"
+ },
+ "Karim_huh": {
+  "who": "Karim",
+  "kind": "huh",
+  "dur": 0.758,
+  "text": "Hein ?"
+ },
+ "Karim_think": {
+  "who": "Karim",
+  "kind": "think",
+  "dur": 0.81,
+  "text": "Hmm…"
+ },
+ "Karim_hum": {
+  "who": "Karim",
+  "kind": "hum",
+  "dur": 1.28,
+  "text": "Hmmm…"
+ },
+ "Karim_win": {
+  "who": "Karim",
+  "kind": "win",
+  "dur": 0.784,
+  "text": "Youpi !"
+ },
+ "Karim_sad": {
+  "who": "Karim",
+  "kind": "sad",
+  "dur": 0.731,
+  "text": "Oh non…"
+ },
+ "Karim_sigh": {
+  "who": "Karim",
+  "kind": "sigh",
+  "dur": 1.045,
+  "text": "Pff…"
+ },
+ "Karim_tsk": {
+  "who": "Karim",
+  "kind": "tsk",
+  "dur": 0.94,
+  "text": "Tss."
+ },
+ "Karim_yum": {
+  "who": "Karim",
+  "kind": "yum",
+  "dur": 2.247,
+  "text": "Miam ! Miam miam !"
+ },
+ "Karim_gulp": {
+  "who": "Karim",
+  "kind": "gulp",
+  "dur": 0.758,
+  "text": "Gulp…"
+ },
+ "Karim_panic": {
+  "who": "Karim",
+  "kind": "panic",
+  "dur": 2.038,
+  "text": "Aah ! Au secours !"
+ },
+ "Karim_giggle": {
+  "who": "Karim",
+  "kind": "giggle",
+  "dur": 0.862,
+  "text": "Hé hé !"
+ },
+ "Karim_scoff": {
+  "who": "Karim",
+  "kind": "scoff",
+  "dur": 1.829,
+  "text": "Pff, ouais."
+ },
+ "Mamie_laugh": {
+  "who": "Mamie",
+  "kind": "laugh",
+  "dur": 1.515,
+  "text": "Ho ho ho."
+ },
+ "Mamie_chuckle": {
+  "who": "Mamie",
+  "kind": "chuckle",
+  "dur": 1.489,
+  "text": "Hé hé hé."
+ },
+ "Mamie_gasp": {
+  "who": "Mamie",
+  "kind": "gasp",
+  "dur": 0.94,
+  "text": "Oh !"
+ },
+ "Mamie_oh": {
+  "who": "Mamie",
+  "kind": "oh",
+  "dur": 1.176,
+  "text": "Oh là là !"
+ },
+ "Mamie_huh": {
+  "who": "Mamie",
+  "kind": "huh",
+  "dur": 0.862,
+  "text": "Hein ?"
+ },
+ "Mamie_think": {
+  "who": "Mamie",
+  "kind": "think",
+  "dur": 1.306,
+  "text": "Hmm… voyons."
+ },
+ "Mamie_hum": {
+  "who": "Mamie",
+  "kind": "hum",
+  "dur": 1.567,
+  "text": "Hmmm…"
+ },
+ "Mamie_win": {
+  "who": "Mamie",
+  "kind": "win",
+  "dur": 1.75,
+  "text": "Oh, bravo !"
+ },
+ "Mamie_sad": {
+  "who": "Mamie",
+  "kind": "sad",
+  "dur": 1.332,
+  "text": "Oh… mon petit."
+ },
+ "Mamie_sigh": {
+  "who": "Mamie",
+  "kind": "sigh",
+  "dur": 1.254,
+  "text": "Oh… pff."
+ },
+ "Mamie_tsk": {
+  "who": "Mamie",
+  "kind": "tsk",
+  "dur": 1.202,
+  "text": "Tss."
+ },
+ "Mamie_yum": {
+  "who": "Mamie",
+  "kind": "yum",
+  "dur": 1.149,
+  "text": "Miam !"
+ },
+ "Mamie_gulp": {
+  "who": "Mamie",
+  "kind": "gulp",
+  "dur": 0.94,
+  "text": "Gulp."
+ },
+ "Mamie_panic": {
+  "who": "Mamie",
+  "kind": "panic",
+  "dur": 0.862,
+  "text": "Aah !"
+ },
+ "Mamie_giggle": {
+  "who": "Mamie",
+  "kind": "giggle",
+  "dur": 1.071,
+  "text": "Hi hi."
+ },
+ "Mamie_scoff": {
+  "who": "Mamie",
+  "kind": "scoff",
+  "dur": 1.358,
+  "text": "Pff, ouais."
+ },
+ "N_laugh": {
+  "who": "N",
+  "kind": "laugh",
+  "dur": 0.627,
+  "text": "Ha ha."
+ },
+ "N_chuckle": {
+  "who": "N",
+  "kind": "chuckle",
+  "dur": 0.862,
+  "text": "Hé hé hé."
+ },
+ "N_gasp": {
+  "who": "N",
+  "kind": "gasp",
+  "dur": 0.627,
+  "text": "Oh !"
+ },
+ "N_oh": {
+  "who": "N",
+  "kind": "oh",
+  "dur": 0.836,
+  "text": "Oh là là !"
+ },
+ "N_huh": {
+  "who": "N",
+  "kind": "huh",
+  "dur": 0.653,
+  "text": "Hein ?"
+ },
+ "N_think": {
+  "who": "N",
+  "kind": "think",
+  "dur": 0.679,
+  "text": "Hmm…"
+ },
+ "N_hum": {
+  "who": "N",
+  "kind": "hum",
+  "dur": 1.019,
+  "text": "Hmmm…"
+ },
+ "N_win": {
+  "who": "N",
+  "kind": "win",
+  "dur": 0.784,
+  "text": "Youpi !"
+ },
+ "N_sad": {
+  "who": "N",
+  "kind": "sad",
+  "dur": 0.47,
+  "text": "Oh…"
+ },
+ "N_sigh": {
+  "who": "N",
+  "kind": "sigh",
+  "dur": 0.94,
+  "text": "Pff…"
+ },
+ "N_tsk": {
+  "who": "N",
+  "kind": "tsk",
+  "dur": 1.045,
+  "text": "Tss."
+ },
+ "N_yum": {
+  "who": "N",
+  "kind": "yum",
+  "dur": 0.81,
+  "text": "Miam !"
+ },
+ "N_gulp": {
+  "who": "N",
+  "kind": "gulp",
+  "dur": 0.81,
+  "text": "Gulp."
+ },
+ "N_panic": {
+  "who": "N",
+  "kind": "panic",
+  "dur": 0.522,
+  "text": "Aah !"
+ },
+ "N_giggle": {
+  "who": "N",
+  "kind": "giggle",
+  "dur": 0.731,
+  "text": "Hi hi hi !"
+ },
+ "N_scoff": {
+  "who": "N",
+  "kind": "scoff",
+  "dur": 1.384,
+  "text": "Pff, ouais."
+ }
+}

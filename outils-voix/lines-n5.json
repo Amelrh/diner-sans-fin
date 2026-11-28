@@ -1,0 +1,296 @@
+[
+ {
+  "id": "n5_01",
+  "who": "N",
+  "text": "Le restaurant. Vingt heures. Enfin.",
+  "group": "intro"
+ },
+ {
+  "id": "n5_02",
+  "who": "N",
+  "text": "Le temps ne rembobine plus.",
+  "group": "intro"
+ },
+ {
+  "id": "n5_03",
+  "who": "Sami",
+  "text": "Plus de bougies. Plus d’aide.",
+  "group": "intro"
+ },
+ {
+  "id": "n5_04",
+  "who": "Mamie",
+  "text": "Débrouille-toi, mon grand.",
+  "group": "intro"
+ },
+ {
+  "id": "n5_05",
+  "who": "N",
+  "text": "Trois moments. Trois leçons. Une addition.",
+  "group": "intro"
+ },
+ {
+  "id": "n5_06",
+  "who": "N",
+  "text": "Épisode un. Le menu.",
+  "group": "ep1"
+ },
+ {
+  "id": "n5_07",
+  "who": "Karim",
+  "text": "Trois plats. Trois tables.",
+  "group": "ep1"
+ },
+ {
+  "id": "n5_08",
+  "who": "Karim",
+  "text": "Je choisis la table.",
+  "group": "ep1"
+ },
+ {
+  "id": "n5_09",
+  "who": "Sami",
+  "text": "Et moi, le plat.",
+  "group": "ep1"
+ },
+ {
+  "id": "n5_10",
+  "who": "N",
+  "text": "Sers le bon plat.",
+  "group": "ep1"
+ },
+ {
+  "id": "n5_11",
+  "who": "N",
+  "text": "Le cuisinier hoche la tête.",
+  "group": "ep1Good"
+ },
+ {
+  "id": "n5_12",
+  "who": "Karim",
+  "text": "Ce plat me plaît.",
+  "group": "ep1Good"
+ },
+ {
+  "id": "n5_13",
+  "who": "N",
+  "text": "Le cuisinier hausse les épaules.",
+  "group": "ep1Bad"
+ },
+ {
+  "id": "n5_14",
+  "who": "Karim",
+  "text": "Bof. Pas terrible.",
+  "group": "ep1Bad"
+ },
+ {
+  "id": "n5_15",
+  "who": "N",
+  "text": "Le menu est compris.",
+  "group": "ep1Win"
+ },
+ {
+  "id": "n5_16",
+  "who": "Sami",
+  "text": "Daube. Fenêtre. Toujours.",
+  "group": "ep1Win"
+ },
+ {
+  "id": "n5_17",
+  "who": "N",
+  "text": "Le menu reste flou.",
+  "group": "ep1Lose"
+ },
+ {
+  "id": "n5_18",
+  "who": "Sami",
+  "text": "J’ai servi au hasard.",
+  "group": "ep1Lose"
+ },
+ {
+  "id": "n5_19",
+  "who": "N",
+  "text": "Épisode deux. Le jardin.",
+  "group": "ep2"
+ },
+ {
+  "id": "n5_20",
+  "who": "N",
+  "text": "Trois portes. Un serveur.",
+  "group": "ep2"
+ },
+ {
+  "id": "n5_21",
+  "who": "Karim",
+  "text": "Une porte reste fermée.",
+  "group": "ep2"
+ },
+ {
+  "id": "n5_22",
+  "who": "Sami",
+  "text": "Laquelle ?",
+  "group": "ep2"
+ },
+ {
+  "id": "n5_23",
+  "who": "N",
+  "text": "Une porte ne sert à rien.",
+  "group": "ep2"
+ },
+ {
+  "id": "n5_24",
+  "who": "N",
+  "text": "Dix jetons. Trois portes.",
+  "group": "ep2Dist"
+ },
+ {
+  "id": "n5_25",
+  "who": "Sami",
+  "text": "À moi de choisir.",
+  "group": "ep2Dist"
+ },
+ {
+  "id": "n5_26",
+  "who": "N",
+  "text": "Le serveur garde une porte.",
+  "group": "ep2Dist"
+ },
+ {
+  "id": "n5_27",
+  "who": "N",
+  "text": "Les portes s’ouvrent.",
+  "group": "ep2Win"
+ },
+ {
+  "id": "n5_28",
+  "who": "Karim",
+  "text": "Tu m’as bien eu.",
+  "group": "ep2Win"
+ },
+ {
+  "id": "n5_29",
+  "who": "N",
+  "text": "Le serveur sourit trop.",
+  "group": "ep2Lose"
+ },
+ {
+  "id": "n5_30",
+  "who": "Sami",
+  "text": "J’ai laissé une porte.",
+  "group": "ep2Lose"
+ },
+ {
+  "id": "n5_31",
+  "who": "N",
+  "text": "Épisode trois. Le passage.",
+  "group": "ep3"
+ },
+ {
+  "id": "n5_32",
+  "who": "Karim",
+  "text": "Pousse-toi, le serveur.",
+  "group": "ep3"
+ },
+ {
+  "id": "n5_33",
+  "who": "Sami",
+  "text": "Mon plateau est plein.",
+  "group": "ep3"
+ },
+ {
+  "id": "n5_34",
+  "who": "N",
+  "text": "Un seul passe.",
+  "group": "ep3"
+ },
+ {
+  "id": "n5_35",
+  "who": "N",
+  "text": "Les écouteurs. Encore une fois.",
+  "group": "ep3Phones"
+ },
+ {
+  "id": "n5_36",
+  "who": "Sami",
+  "text": "Je ne peux plus reculer.",
+  "group": "ep3Phones"
+ },
+ {
+  "id": "n5_37",
+  "who": "Karim",
+  "text": "D’accord. Je cède.",
+  "group": "ep3Phones"
+ },
+ {
+  "id": "n5_38",
+  "who": "N",
+  "text": "Tout se casse.",
+  "group": "ep3Crash"
+ },
+ {
+  "id": "n5_39",
+  "who": "Karim",
+  "text": "Aïe. Mon plateau.",
+  "group": "ep3Crash"
+ },
+ {
+  "id": "n5_40",
+  "who": "Karim",
+  "text": "Merci, le serveur.",
+  "group": "ep3Pass"
+ },
+ {
+  "id": "n5_41",
+  "who": "Sami",
+  "text": "Un seul passe.",
+  "group": "ep3Pass"
+ },
+ {
+  "id": "n5_42",
+  "who": "N",
+  "text": "Le passage est libre.",
+  "group": "ep3Win"
+ },
+ {
+  "id": "n5_43",
+  "who": "Sami",
+  "text": "J’ai trouvé la mesure.",
+  "group": "ep3Win"
+ },
+ {
+  "id": "n5_44",
+  "who": "N",
+  "text": "Le plateau tremble encore.",
+  "group": "ep3Lose"
+ },
+ {
+  "id": "n5_45",
+  "who": "Sami",
+  "text": "J’ai forcé, ou trop reculé.",
+  "group": "ep3Lose"
+ },
+ {
+  "id": "n5_46",
+  "who": "N",
+  "text": "Trois épreuves. Une seule addition.",
+  "group": "bilan"
+ },
+ {
+  "id": "n5_47",
+  "who": "Mamie",
+  "text": "Venez. On va souffler.",
+  "group": "bilan"
+ },
+ {
+  "id": "n5_48",
+  "who": "Mamie",
+  "text": "Je voulais que vous appreniez",
+  "group": "finale"
+ },
+ {
+  "id": "n5_49",
+  "who": "Mamie",
+  "text": "à vous parler.",
+  "group": "finale"
+ }
+]

@@ -1,0 +1,1358 @@
+{
+ "intro_01": {
+  "who": "N",
+  "file": "voix-off/intro_01.mp3",
+  "dur": 8.986,
+  "text": "Il était une fois une famille de renards. Ce soir-là, Mamie Renarde fêtait ses quatre-vingt-dix ans. Le dîner, c’était à vingt heures. Pile."
+ },
+ "intro_02": {
+  "who": "Sami",
+  "file": "voix-off/intro_02.mp3",
+  "dur": 4.075,
+  "text": "Oh là là… dix-neuf heures cinquante-six ! Mamie va me tuer."
+ },
+ "intro_03": {
+  "who": "Sami",
+  "file": "voix-off/intro_03.mp3",
+  "dur": 6.426,
+  "text": "Allez, courage. Les lanternes sont allumées, ça sent la cannelle… j’ai peut-être encore une chance."
+ },
+ "intro_04": {
+  "who": "Karim",
+  "file": "voix-off/intro_04.mp3",
+  "dur": 4.519,
+  "text": "Alors, il est prêt, ce gâteau ? Dis-moi qu’il est prêt !"
+ },
+ "intro_05": {
+  "who": "Sara",
+  "file": "voix-off/intro_05.mp3",
+  "dur": 2.691,
+  "text": "Karim, c’est la troisième fois en cinq minutes."
+ },
+ "intro_06": {
+  "who": "Karim",
+  "file": "voix-off/intro_06.mp3",
+  "dur": 6.269,
+  "text": "Un gâteau tout seul, c’est un gâteau en danger. Moi, je le surveille, c’est tout."
+ },
+ "intro_07": {
+  "who": "Sara",
+  "file": "voix-off/intro_07.mp3",
+  "dur": 4.153,
+  "text": "Hmm. Je note. Page douze : « Karim, très constant dans l’effort. »"
+ },
+ "intro_08": {
+  "who": "Karim",
+  "file": "voix-off/intro_08.mp3",
+  "dur": 2.586,
+  "text": "Hé ! C’est un compliment, ça ?"
+ },
+ "intro_09": {
+  "who": "Mamie",
+  "file": "voix-off/intro_09.mp3",
+  "dur": 6.008,
+  "text": "Doucement, mes petits. On attend Sami. Une famille, ça mange ensemble."
+ },
+ "intro_10": {
+  "who": "Mamie",
+  "file": "voix-off/intro_10.mp3",
+  "dur": 2.534,
+  "text": "Alors ? On est tous là ?"
+ },
+ "intro_11": {
+  "who": "Sara",
+  "file": "voix-off/intro_11.mp3",
+  "dur": 4.65,
+  "text": "Presque. Il manque Sami. Il arrive toujours cinq minutes avant la fin du monde, celui-là."
+ },
+ "intro_12": {
+  "who": "Sami",
+  "file": "voix-off/intro_12.mp3",
+  "dur": 3.187,
+  "text": "Me voilà, me voilà ! Pas de panique !"
+ },
+ "intro_13": {
+  "who": "Karim",
+  "file": "voix-off/intro_13.mp3",
+  "dur": 4.571,
+  "text": "Sami ! Assieds-toi vite, le gâteau commence à me regarder bizarrement."
+ },
+ "intro_14": {
+  "who": "N",
+  "file": "voix-off/intro_14.mp3",
+  "dur": 3.892,
+  "text": "Karim éclate de rire. Sara relève le nez de son carnet."
+ },
+ "intro_15": {
+  "who": "Sami",
+  "file": "voix-off/intro_15.mp3",
+  "dur": 7.288,
+  "text": "Désolé… je suis passé par le chemin des lanternes. Il y avait plein de lucioles, vous auriez dû voir ça."
+ },
+ "intro_16": {
+  "who": "Mamie",
+  "file": "voix-off/intro_16.mp3",
+  "dur": 3.709,
+  "text": "Ce n’est pas grave, mon grand. Tu arrives juste à temps."
+ },
+ "intro_17": {
+  "who": "N",
+  "file": "voix-off/intro_17.mp3",
+  "dur": 3.474,
+  "text": "Sur la poitrine de Mamie, la vieille montre se met à briller…"
+ },
+ "intro_18": {
+  "who": "Sara",
+  "file": "voix-off/intro_18.mp3",
+  "dur": 3.448,
+  "text": "Vous avez vu ? Elle brille. Et elle tourne beaucoup trop vite."
+ },
+ "intro_19": {
+  "who": "Sami",
+  "file": "voix-off/intro_19.mp3",
+  "dur": 1.75,
+  "text": "Quoi ? Vu quoi ?"
+ },
+ "intro_20": {
+  "who": "Mamie",
+  "file": "voix-off/intro_20.mp3",
+  "dur": 3.448,
+  "text": "Oh… déjà ? Je croyais avoir encore un peu de temps."
+ },
+ "intro_21": {
+  "who": "N",
+  "file": "voix-off/intro_21.mp3",
+  "dur": 1.567,
+  "text": "Tic… tac… tic… Vingt heures."
+ },
+ "intro_22": {
+  "who": "N",
+  "file": "voix-off/intro_22.mp3",
+  "dur": 0.653,
+  "text": "BOUM !"
+ },
+ "intro_23": {
+  "who": "Mamie",
+  "file": "voix-off/intro_23.mp3",
+  "dur": 1.802,
+  "text": "Alors… on est… tous là… ?"
+ },
+ "intro_24": {
+  "who": "Sami",
+  "file": "voix-off/intro_24.mp3",
+  "dur": 0.522,
+  "text": "…Hein ?"
+ },
+ "intro_25": {
+  "who": "Sami",
+  "file": "voix-off/intro_25.mp3",
+  "dur": 2.691,
+  "text": "Attends. Je viens d’arriver, là."
+ },
+ "intro_26": {
+  "who": "Sami",
+  "file": "voix-off/intro_26.mp3",
+  "dur": 3.422,
+  "text": "Les lanternes, la porte, la cannelle… tout recommence."
+ },
+ "intro_27": {
+  "who": "N",
+  "file": "voix-off/intro_27.mp3",
+  "dur": 4.65,
+  "text": "Le dîner ne finira jamais. Sauf si Sami comprend enfin sa famille."
+ },
+ "n2_01": {
+  "who": "N",
+  "file": "voix-off/n2_01.mp3",
+  "dur": 1.829,
+  "text": "Vingt heures. Encore."
+ },
+ "n2_02": {
+  "who": "N",
+  "file": "voix-off/n2_02.mp3",
+  "dur": 3.631,
+  "text": "Cette fois, le gâteau est arrivé. Il est… énorme."
+ },
+ "n2_03": {
+  "who": "Sami",
+  "file": "voix-off/n2_03.mp3",
+  "dur": 2.064,
+  "text": "C’est un gâteau ou une colline ?"
+ },
+ "n2_04": {
+  "who": "Karim",
+  "file": "voix-off/n2_04.mp3",
+  "dur": 2.9,
+  "text": "C’est un gâteau. Un très gros gâteau."
+ },
+ "n2_05": {
+  "who": "Sara",
+  "file": "voix-off/n2_05.mp3",
+  "dur": 2.142,
+  "text": "Il est trop grand pour la table."
+ },
+ "n2_06": {
+  "who": "Mamie",
+  "file": "voix-off/n2_06.mp3",
+  "dur": 2.743,
+  "text": "On le porte à deux. Ou on grignote."
+ },
+ "n2_07": {
+  "who": "Mamie",
+  "file": "voix-off/n2_07.mp3",
+  "dur": 2.038,
+  "text": "À toi de voir, mon grand."
+ },
+ "n2_08": {
+  "who": "Sami",
+  "file": "voix-off/n2_08.mp3",
+  "dur": 3.553,
+  "text": "Tout seul, il me tombe dessus. J’ai compris."
+ },
+ "n2_09": {
+  "who": "N",
+  "file": "voix-off/n2_09.mp3",
+  "dur": 2.769,
+  "text": "Sara grignote. Toujours. Pour l’instant."
+ },
+ "n2_10": {
+  "who": "Sara",
+  "file": "voix-off/n2_10.mp3",
+  "dur": 2.56,
+  "text": "Moi je suis une fille de confiance… jusqu’au dessert."
+ },
+ "n2_11": {
+  "who": "Sara",
+  "file": "voix-off/n2_11.mp3",
+  "dur": 2.011,
+  "text": "Je grignote. C’est plus sûr."
+ },
+ "n2_12": {
+  "who": "Karim",
+  "file": "voix-off/n2_12.mp3",
+  "dur": 2.403,
+  "text": "Moi je dis : on le porte !"
+ },
+ "n2_13": {
+  "who": "Mamie",
+  "file": "voix-off/n2_13.mp3",
+  "dur": 1.933,
+  "text": "Doucement, mes petits."
+ },
+ "n2_31": {
+  "who": "N",
+  "file": "voix-off/n2_31.mp3",
+  "dur": 2.795,
+  "text": "Sara relève la tête. Elle te regarde."
+ },
+ "n2_32": {
+  "who": "Sara",
+  "file": "voix-off/n2_32.mp3",
+  "dur": 1.802,
+  "text": "Je note tout. Même toi."
+ },
+ "n2_33": {
+  "who": "Sami",
+  "file": "voix-off/n2_33.mp3",
+  "dur": 2.194,
+  "text": "Elle copie ce que je viens de faire ?"
+ },
+ "n2_14": {
+  "who": "Karim",
+  "file": "voix-off/n2_14.mp3",
+  "dur": 2.247,
+  "text": "Hé, tu portes tout seul ?"
+ },
+ "n2_15": {
+  "who": "N",
+  "file": "voix-off/n2_15.mp3",
+  "dur": 1.28,
+  "text": "Le gâteau penche."
+ },
+ "n2_16": {
+  "who": "N",
+  "file": "voix-off/n2_16.mp3",
+  "dur": 0.993,
+  "text": "BADABOUM."
+ },
+ "n2_17": {
+  "who": "Karim",
+  "file": "voix-off/n2_17.mp3",
+  "dur": 1.698,
+  "text": "HA ! Il a glissé !"
+ },
+ "n2_18": {
+  "who": "Sara",
+  "file": "voix-off/n2_18.mp3",
+  "dur": 1.881,
+  "text": "Tu portais tout seul, aussi."
+ },
+ "n2_19": {
+  "who": "Mamie",
+  "file": "voix-off/n2_19.mp3",
+  "dur": 1.672,
+  "text": "Mon pauvre chou."
+ },
+ "n2_20": {
+  "who": "Sami",
+  "file": "voix-off/n2_20.mp3",
+  "dur": 2.194,
+  "text": "J’ai payé. Mais j’ai compris."
+ },
+ "n2_48": {
+  "who": "Sara",
+  "file": "voix-off/n2_48.mp3",
+  "dur": 1.254,
+  "text": "Toute seule… ça glisse."
+ },
+ "n2_49": {
+  "who": "N",
+  "file": "voix-off/n2_49.mp3",
+  "dur": 0.914,
+  "text": "BADABOUM."
+ },
+ "n2_50": {
+  "who": "Karim",
+  "file": "voix-off/n2_50.mp3",
+  "dur": 2.377,
+  "text": "HA ! Sara aussi !"
+ },
+ "n2_51": {
+  "who": "Sami",
+  "file": "voix-off/n2_51.mp3",
+  "dur": 2.717,
+  "text": "Je grignotais. Tranquille."
+ },
+ "n2_52": {
+  "who": "Mamie",
+  "file": "voix-off/n2_52.mp3",
+  "dur": 2.482,
+  "text": "Personne ne porte tout seul."
+ },
+ "n2_21": {
+  "who": "N",
+  "file": "voix-off/n2_21.mp3",
+  "dur": 2.09,
+  "text": "À deux, le gâteau tient."
+ },
+ "n2_22": {
+  "who": "Sara",
+  "file": "voix-off/n2_22.mp3",
+  "dur": 1.071,
+  "text": "Ah. C’était donc ça."
+ },
+ "n2_23": {
+  "who": "Karim",
+  "file": "voix-off/n2_23.mp3",
+  "dur": 1.672,
+  "text": "Miam ! Miam !"
+ },
+ "n2_24": {
+  "who": "Mamie",
+  "file": "voix-off/n2_24.mp3",
+  "dur": 2.325,
+  "text": "Voilà. Ensemble."
+ },
+ "n2_25": {
+  "who": "N",
+  "file": "voix-off/n2_25.mp3",
+  "dur": 2.873,
+  "text": "On grignote. C’est sûr. C’est tiède."
+ },
+ "n2_26": {
+  "who": "Mamie",
+  "file": "voix-off/n2_26.mp3",
+  "dur": 2.586,
+  "text": "C’est bien aussi, tu sais."
+ },
+ "n2_27": {
+  "who": "Sami",
+  "file": "voix-off/n2_27.mp3",
+  "dur": 1.593,
+  "text": "Attends… je rembobine."
+ },
+ "n2_28": {
+  "who": "N",
+  "file": "voix-off/n2_28.mp3",
+  "dur": 2.664,
+  "text": "La scène rejoue. Sara refait pareil."
+ },
+ "n2_29": {
+  "who": "Sami",
+  "file": "voix-off/n2_29.mp3",
+  "dur": 2.664,
+  "text": "Elle a refait exactement pareil."
+ },
+ "n2_30": {
+  "who": "N",
+  "file": "voix-off/n2_30.mp3",
+  "dur": 2.168,
+  "text": "Plus de bougie. Le temps tient bon."
+ },
+ "n2_34": {
+  "who": "Sara",
+  "file": "voix-off/n2_34.mp3",
+  "dur": 2.142,
+  "text": "Pari : si tu portes, je fais quoi ?"
+ },
+ "n2_35": {
+  "who": "Sara",
+  "file": "voix-off/n2_35.mp3",
+  "dur": 2.194,
+  "text": "Réfléchis bien. Une part en jeu."
+ },
+ "n2_36": {
+  "who": "Sara",
+  "file": "voix-off/n2_36.mp3",
+  "dur": 1.724,
+  "text": "Perdu. Tu me connais mal."
+ },
+ "n2_37": {
+  "who": "Sara",
+  "file": "voix-off/n2_37.mp3",
+  "dur": 1.515,
+  "text": "Gagné. Tu me connais."
+ },
+ "n2_38": {
+  "who": "N",
+  "file": "voix-off/n2_38.mp3",
+  "dur": 2.168,
+  "text": "Le silence s’installe. Doré."
+ },
+ "n2_39": {
+  "who": "Mamie",
+  "file": "voix-off/n2_39.mp3",
+  "dur": 3.291,
+  "text": "Voilà. Ensemble, toujours."
+ },
+ "n2_40": {
+  "who": "Karim",
+  "file": "voix-off/n2_40.mp3",
+  "dur": 2.299,
+  "text": "Le plus gros morceau, c’était ça."
+ },
+ "n2_41": {
+  "who": "Sara",
+  "file": "voix-off/n2_41.mp3",
+  "dur": 1.62,
+  "text": "Je note : Sami a insisté."
+ },
+ "n2_42": {
+  "who": "Sami",
+  "file": "voix-off/n2_42.mp3",
+  "dur": 2.247,
+  "text": "Le gâteau peut être coupé."
+ },
+ "n2_47": {
+  "who": "Mamie",
+  "file": "voix-off/n2_47.mp3",
+  "dur": 2.978,
+  "text": "Tu es tombé. Et tu as recommencé."
+ },
+ "n2_43": {
+  "who": "N",
+  "file": "voix-off/n2_43.mp3",
+  "dur": 2.299,
+  "text": "Le silence s’installe. Tiède."
+ },
+ "n2_44": {
+  "who": "Mamie",
+  "file": "voix-off/n2_44.mp3",
+  "dur": 2.299,
+  "text": "C’est bien. C’est sûr."
+ },
+ "n2_45": {
+  "who": "Karim",
+  "file": "voix-off/n2_45.mp3",
+  "dur": 1.802,
+  "text": "Y avait plus de gâteau ?"
+ },
+ "n2_46": {
+  "who": "Sami",
+  "file": "voix-off/n2_46.mp3",
+  "dur": 2.769,
+  "text": "On a mangé. C’est déjà ça."
+ },
+ "n3_01": {
+  "who": "N",
+  "file": "voix-off/n3_01.mp3",
+  "dur": 2.664,
+  "text": "La cuisine. Vingt heures. Encore."
+ },
+ "n3_02": {
+  "who": "N",
+  "file": "voix-off/n3_02.mp3",
+  "dur": 2.038,
+  "text": "Trois bocaux brillent sur l’étagère."
+ },
+ "n3_03": {
+  "who": "Mamie",
+  "file": "voix-off/n3_03.mp3",
+  "dur": 1.228,
+  "text": "Mon petit…"
+ },
+ "n3_04": {
+  "who": "Mamie",
+  "file": "voix-off/n3_04.mp3",
+  "dur": 1.881,
+  "text": "Je te connais depuis toujours."
+ },
+ "n3_05": {
+  "who": "Sami",
+  "file": "voix-off/n3_05.mp3",
+  "dur": 0.705,
+  "text": "Heu…"
+ },
+ "n3_06": {
+  "who": "Mamie",
+  "file": "voix-off/n3_06.mp3",
+  "dur": 2.194,
+  "text": "C’est exactement le problème."
+ },
+ "n3_07": {
+  "who": "N",
+  "file": "voix-off/n3_07.mp3",
+  "dur": 1.985,
+  "text": "Elle ouvre son carnet. Page un."
+ },
+ "n3_08": {
+  "who": "Mamie",
+  "file": "voix-off/n3_08.mp3",
+  "dur": 2.743,
+  "text": "Un bocal. Une leçon."
+ },
+ "n3_09": {
+  "who": "Mamie",
+  "file": "voix-off/n3_09.mp3",
+  "dur": 3.265,
+  "text": "Je surveille un bocal. Un seul."
+ },
+ "n3_10": {
+  "who": "Sami",
+  "file": "voix-off/n3_10.mp3",
+  "dur": 1.489,
+  "text": "Et si je prends le bon ?"
+ },
+ "n3_11": {
+  "who": "Mamie",
+  "file": "voix-off/n3_11.mp3",
+  "dur": 3.396,
+  "text": "Tu gagnes. Sinon, je garde tout."
+ },
+ "n3_12": {
+  "who": "N",
+  "file": "voix-off/n3_12.mp3",
+  "dur": 2.038,
+  "text": "Quatre manches. Choisis vite."
+ },
+ "n3_13": {
+  "who": "Mamie",
+  "file": "voix-off/n3_13.mp3",
+  "dur": 2.534,
+  "text": "Hm. Bien joué."
+ },
+ "n3_14": {
+  "who": "Sami",
+  "file": "voix-off/n3_14.mp3",
+  "dur": 1.019,
+  "text": "Deux parts !"
+ },
+ "n3_50": {
+  "who": "Sami",
+  "file": "voix-off/n3_50.mp3",
+  "dur": 2.56,
+  "text": "Trois parts ! Le jackpot."
+ },
+ "n3_51": {
+  "who": "Mamie",
+  "file": "voix-off/n3_51.mp3",
+  "dur": 2.534,
+  "text": "Profite. Ça ne durera pas."
+ },
+ "n3_52": {
+  "who": "Sami",
+  "file": "voix-off/n3_52.mp3",
+  "dur": 1.75,
+  "text": "Un biscuit. Sec."
+ },
+ "n3_53": {
+  "who": "Mamie",
+  "file": "voix-off/n3_53.mp3",
+  "dur": 2.22,
+  "text": "Les biscuits, c’est honnête."
+ },
+ "n3_15": {
+  "who": "Mamie",
+  "file": "voix-off/n3_15.mp3",
+  "dur": 1.437,
+  "text": "Je t’attendais."
+ },
+ "n3_16": {
+  "who": "Sami",
+  "file": "voix-off/n3_16.mp3",
+  "dur": 1.541,
+  "text": "Comment elle savait ?"
+ },
+ "n3_17": {
+  "who": "Mamie",
+  "file": "voix-off/n3_17.mp3",
+  "dur": 2.508,
+  "text": "Le baklawa. Encore."
+ },
+ "n3_18": {
+  "who": "N",
+  "file": "voix-off/n3_18.mp3",
+  "dur": 1.881,
+  "text": "Elle note. Sans regarder."
+ },
+ "n3_19": {
+  "who": "N",
+  "file": "voix-off/n3_19.mp3",
+  "dur": 2.116,
+  "text": "Le carnet griffonne. Page deux."
+ },
+ "n3_20": {
+  "who": "Sami",
+  "file": "voix-off/n3_20.mp3",
+  "dur": 1.593,
+  "text": "Attends… je rembobine."
+ },
+ "n3_21": {
+  "who": "N",
+  "file": "voix-off/n3_21.mp3",
+  "dur": 1.802,
+  "text": "Mamie ne rejoue pas pareil."
+ },
+ "n3_22": {
+  "who": "Sami",
+  "file": "voix-off/n3_22.mp3",
+  "dur": 2.09,
+  "text": "Elle a changé de bocal ?!"
+ },
+ "n3_23": {
+  "who": "Mamie",
+  "file": "voix-off/n3_23.mp3",
+  "dur": 2.691,
+  "text": "Je ne répète jamais. Jamais."
+ },
+ "n3_24": {
+  "who": "N",
+  "file": "voix-off/n3_24.mp3",
+  "dur": 2.247,
+  "text": "Plus de bougie. Le temps tient bon."
+ },
+ "n3_25": {
+  "who": "Mamie",
+  "file": "voix-off/n3_25.mp3",
+  "dur": 2.56,
+  "text": "Maintenant, le sac de jetons."
+ },
+ "n3_26": {
+  "who": "N",
+  "file": "voix-off/n3_26.mp3",
+  "dur": 2.795,
+  "text": "Dix jetons. Trois bocaux. Répartis."
+ },
+ "n3_27": {
+  "who": "Sami",
+  "file": "voix-off/n3_27.mp3",
+  "dur": 2.273,
+  "text": "Dix jetons ? Pour quoi faire ?"
+ },
+ "n3_28": {
+  "who": "Mamie",
+  "file": "voix-off/n3_28.mp3",
+  "dur": 2.011,
+  "text": "Pour parier sur tes envies."
+ },
+ "n3_29": {
+  "who": "N",
+  "file": "voix-off/n3_29.mp3",
+  "dur": 2.873,
+  "text": "Un jeton tiré au hasard. Dix manches."
+ },
+ "n3_30": {
+  "who": "Mamie",
+  "file": "voix-off/n3_30.mp3",
+  "dur": 2.168,
+  "text": "Un bocal vide s’endort."
+ },
+ "n3_31": {
+  "who": "Sami",
+  "file": "voix-off/n3_31.mp3",
+  "dur": 2.325,
+  "text": "Alors je répartis comment ?"
+ },
+ "n3_32": {
+  "who": "Mamie",
+  "file": "voix-off/n3_32.mp3",
+  "dur": 3.056,
+  "text": "Devine. Moi, je te connais."
+ },
+ "n3_33": {
+  "who": "N",
+  "file": "voix-off/n3_33.mp3",
+  "dur": 2.586,
+  "text": "Le sac se vide. Le carnet compte."
+ },
+ "n3_34": {
+  "who": "Mamie",
+  "file": "voix-off/n3_34.mp3",
+  "dur": 2.09,
+  "text": "Les biscuits secs… vraiment ?"
+ },
+ "n3_39": {
+  "who": "Mamie",
+  "file": "voix-off/n3_39.mp3",
+  "dur": 1.672,
+  "text": "Je te connais trop bien."
+ },
+ "n3_40": {
+  "who": "Sami",
+  "file": "voix-off/n3_40.mp3",
+  "dur": 1.384,
+  "text": "Encore raté."
+ },
+ "n3_35": {
+  "who": "Mamie",
+  "file": "voix-off/n3_35.mp3",
+  "dur": 2.873,
+  "text": "Trois parts égales. Tu as compris."
+ },
+ "n3_36": {
+  "who": "Sami",
+  "file": "voix-off/n3_36.mp3",
+  "dur": 2.168,
+  "text": "Elle ne sait plus où regarder."
+ },
+ "n3_37": {
+  "who": "N",
+  "file": "voix-off/n3_37.mp3",
+  "dur": 2.377,
+  "text": "Ses yeux tournent. Le carnet tombe."
+ },
+ "n3_38": {
+  "who": "Mamie",
+  "file": "voix-off/n3_38.mp3",
+  "dur": 1.75,
+  "text": "Mon petit… tu m’as eue."
+ },
+ "n3_42": {
+  "who": "N",
+  "file": "voix-off/n3_42.mp3",
+  "dur": 2.325,
+  "text": "Le silence s’installe. Doré."
+ },
+ "n3_43": {
+  "who": "Mamie",
+  "file": "voix-off/n3_43.mp3",
+  "dur": 2.325,
+  "text": "Voilà. Tu as appris."
+ },
+ "n3_44": {
+  "who": "Sami",
+  "file": "voix-off/n3_44.mp3",
+  "dur": 2.821,
+  "text": "Le hasard, ça se mélange."
+ },
+ "n3_45": {
+  "who": "Mamie",
+  "file": "voix-off/n3_45.mp3",
+  "dur": 2.456,
+  "text": "Et moi, je range mes bocaux."
+ },
+ "n3_46": {
+  "who": "N",
+  "file": "voix-off/n3_46.mp3",
+  "dur": 2.299,
+  "text": "Le silence s’installe. Tiède."
+ },
+ "n3_47": {
+  "who": "Mamie",
+  "file": "voix-off/n3_47.mp3",
+  "dur": 2.351,
+  "text": "C’est bien. C’est sûr."
+ },
+ "n3_48": {
+  "who": "Sami",
+  "file": "voix-off/n3_48.mp3",
+  "dur": 1.907,
+  "text": "J’ai encore tout misé."
+ },
+ "n3_49": {
+  "who": "Mamie",
+  "file": "voix-off/n3_49.mp3",
+  "dur": 1.672,
+  "text": "Un jour, mon grand."
+ },
+ "n4_01": {
+  "who": "N",
+  "file": "voix-off/n4_01.mp3",
+  "dur": 2.769,
+  "text": "Le couloir. Vingt heures. Encore."
+ },
+ "n4_02": {
+  "who": "N",
+  "file": "voix-off/n4_02.mp3",
+  "dur": 2.299,
+  "text": "Sami d’un côté. Karim de l’autre."
+ },
+ "n4_03": {
+  "who": "Karim",
+  "file": "voix-off/n4_03.mp3",
+  "dur": 1.28,
+  "text": "Je passe !"
+ },
+ "n4_04": {
+  "who": "Sami",
+  "file": "voix-off/n4_04.mp3",
+  "dur": 1.071,
+  "text": "Moi aussi !"
+ },
+ "n4_05": {
+  "who": "Karim",
+  "file": "voix-off/n4_05.mp3",
+  "dur": 1.75,
+  "text": "Alors bonne chance."
+ },
+ "n4_06": {
+  "who": "N",
+  "file": "voix-off/n4_06.mp3",
+  "dur": 2.926,
+  "text": "Deux plateaux. Un couloir trop étroit."
+ },
+ "n4_07": {
+  "who": "N",
+  "file": "voix-off/n4_07.mp3",
+  "dur": 1.672,
+  "text": "Les verres tremblent déjà."
+ },
+ "n4_08": {
+  "who": "Karim",
+  "file": "voix-off/n4_08.mp3",
+  "dur": 2.586,
+  "text": "Un seul passe. Devine qui."
+ },
+ "n4_09": {
+  "who": "Sami",
+  "file": "voix-off/n4_09.mp3",
+  "dur": 1.985,
+  "text": "Et si on avance tous les deux ?"
+ },
+ "n4_10": {
+  "who": "Karim",
+  "file": "voix-off/n4_10.mp3",
+  "dur": 1.515,
+  "text": "Tout se casse."
+ },
+ "n4_11": {
+  "who": "N",
+  "file": "voix-off/n4_11.mp3",
+  "dur": 2.351,
+  "text": "Avancer. Ou céder. À toi."
+ },
+ "n4_12": {
+  "who": "N",
+  "file": "voix-off/n4_12.mp3",
+  "dur": 1.176,
+  "text": "Tout se casse."
+ },
+ "n4_13": {
+  "who": "Karim",
+  "file": "voix-off/n4_13.mp3",
+  "dur": 1.724,
+  "text": "Aïe. Mes verres."
+ },
+ "n4_14": {
+  "who": "Sami",
+  "file": "voix-off/n4_14.mp3",
+  "dur": 1.463,
+  "text": "Les miens aussi."
+ },
+ "n4_15": {
+  "who": "Sami",
+  "file": "voix-off/n4_15.mp3",
+  "dur": 1.646,
+  "text": "Pardon ! Pardon !"
+ },
+ "n4_16": {
+  "who": "Karim",
+  "file": "voix-off/n4_16.mp3",
+  "dur": 1.907,
+  "text": "Tu me dois un thé."
+ },
+ "n4_17": {
+  "who": "Karim",
+  "file": "voix-off/n4_17.mp3",
+  "dur": 1.646,
+  "text": "Merci, cousin."
+ },
+ "n4_18": {
+  "who": "Sami",
+  "file": "voix-off/n4_18.mp3",
+  "dur": 1.985,
+  "text": "J’ai failli tout lâcher."
+ },
+ "n4_19": {
+  "who": "N",
+  "file": "voix-off/n4_19.mp3",
+  "dur": 2.664,
+  "text": "Deux pas de recul. Personne ne passe."
+ },
+ "n4_20": {
+  "who": "Karim",
+  "file": "voix-off/n4_20.mp3",
+  "dur": 2.534,
+  "text": "Après toi. Non, après toi."
+ },
+ "n4_21": {
+  "who": "N",
+  "file": "voix-off/n4_21.mp3",
+  "dur": 2.456,
+  "text": "Une nouvelle icône. Des écouteurs."
+ },
+ "n4_22": {
+  "who": "Sami",
+  "file": "voix-off/n4_22.mp3",
+  "dur": 1.881,
+  "text": "Je ne t’entends pas !"
+ },
+ "n4_23": {
+  "who": "Karim",
+  "file": "voix-off/n4_23.mp3",
+  "dur": 2.769,
+  "text": "Quoi ? Je n’entends rien !"
+ },
+ "n4_24": {
+  "who": "N",
+  "file": "voix-off/n4_24.mp3",
+  "dur": 2.194,
+  "text": "Les écouteurs ferment une porte."
+ },
+ "n4_25": {
+  "who": "Sami",
+  "file": "voix-off/n4_25.mp3",
+  "dur": 2.142,
+  "text": "Je ne peux plus reculer."
+ },
+ "n4_26": {
+  "who": "Karim",
+  "file": "voix-off/n4_26.mp3",
+  "dur": 2.247,
+  "text": "D’accord. Je cède."
+ },
+ "n4_27": {
+  "who": "N",
+  "file": "voix-off/n4_27.mp3",
+  "dur": 1.881,
+  "text": "Il sait que tu n’entendras pas."
+ },
+ "n4_28": {
+  "who": "N",
+  "file": "voix-off/n4_28.mp3",
+  "dur": 2.873,
+  "text": "Les écouteurs restent dans la poche."
+ },
+ "n4_29": {
+  "who": "N",
+  "file": "voix-off/n4_29.mp3",
+  "dur": 1.829,
+  "text": "Karim met ses écouteurs."
+ },
+ "n4_30": {
+  "who": "Karim",
+  "file": "voix-off/n4_30.mp3",
+  "dur": 2.482,
+  "text": "Quoi ? Je n’entends rien !"
+ },
+ "n4_31": {
+  "who": "Sami",
+  "file": "voix-off/n4_31.mp3",
+  "dur": 1.489,
+  "text": "Il ne m’entend plus."
+ },
+ "n4_32": {
+  "who": "N",
+  "file": "voix-off/n4_32.mp3",
+  "dur": 2.273,
+  "text": "S’il fonce, il ne s’arrêtera pas."
+ },
+ "n4_33": {
+  "who": "N",
+  "file": "voix-off/n4_33.mp3",
+  "dur": 1.489,
+  "text": "Il ne t’a pas entendu."
+ },
+ "n4_34": {
+  "who": "Karim",
+  "file": "voix-off/n4_34.mp3",
+  "dur": 2.534,
+  "text": "Pardon ! Je n’entends rien !"
+ },
+ "n4_35": {
+  "who": "N",
+  "file": "voix-off/n4_35.mp3",
+  "dur": 2.22,
+  "text": "Le silence s’installe. Doré."
+ },
+ "n4_36": {
+  "who": "Sami",
+  "file": "voix-off/n4_36.mp3",
+  "dur": 2.273,
+  "text": "J’ai posé mes écouteurs."
+ },
+ "n4_37": {
+  "who": "Karim",
+  "file": "voix-off/n4_37.mp3",
+  "dur": 2.116,
+  "text": "Et moi, j’ai cédé."
+ },
+ "n4_38": {
+  "who": "N",
+  "file": "voix-off/n4_38.mp3",
+  "dur": 2.952,
+  "text": "Un seul passe. Mais personne ne casse."
+ },
+ "n4_39": {
+  "who": "N",
+  "file": "voix-off/n4_39.mp3",
+  "dur": 2.377,
+  "text": "Le silence s’installe. Tiède."
+ },
+ "n4_40": {
+  "who": "Karim",
+  "file": "voix-off/n4_40.mp3",
+  "dur": 2.038,
+  "text": "On a encore cassé des verres."
+ },
+ "n4_41": {
+  "who": "Sami",
+  "file": "voix-off/n4_41.mp3",
+  "dur": 2.142,
+  "text": "Mamie va entendre ça."
+ },
+ "n4_42": {
+  "who": "N",
+  "file": "voix-off/n4_42.mp3",
+  "dur": 2.56,
+  "text": "Le couloir attend la prochaine boucle."
+ },
+ "n4_43": {
+  "who": "N",
+  "file": "voix-off/n4_43.mp3",
+  "dur": 5.094,
+  "text": "Le silence s’installe. Personne n’a cassé. Mais personne n’a vraiment choisi."
+ },
+ "n4_44": {
+  "who": "Karim",
+  "file": "voix-off/n4_44.mp3",
+  "dur": 3.474,
+  "text": "On a reculé tous les deux. On est polis, quoi."
+ },
+ "n4_45": {
+  "who": "Sami",
+  "file": "voix-off/n4_45.mp3",
+  "dur": 2.247,
+  "text": "Poli, c’est pas pareil que malin."
+ },
+ "n4_46": {
+  "who": "N",
+  "file": "voix-off/n4_46.mp3",
+  "dur": 2.429,
+  "text": "Le couloir attend la prochaine boucle."
+ },
+ "n5_01": {
+  "who": "N",
+  "file": "voix-off/n5_01.mp3",
+  "dur": 2.795,
+  "text": "Le restaurant. Vingt heures. Enfin."
+ },
+ "n5_02": {
+  "who": "N",
+  "file": "voix-off/n5_02.mp3",
+  "dur": 1.698,
+  "text": "Le temps ne rembobine plus."
+ },
+ "n5_03": {
+  "who": "Sami",
+  "file": "voix-off/n5_03.mp3",
+  "dur": 1.802,
+  "text": "Plus de bougies. Plus d’aide."
+ },
+ "n5_04": {
+  "who": "Mamie",
+  "file": "voix-off/n5_04.mp3",
+  "dur": 1.959,
+  "text": "Débrouille-toi, mon grand."
+ },
+ "n5_05": {
+  "who": "N",
+  "file": "voix-off/n5_05.mp3",
+  "dur": 2.743,
+  "text": "Trois moments. Trois leçons. Une addition."
+ },
+ "n5_06": {
+  "who": "N",
+  "file": "voix-off/n5_06.mp3",
+  "dur": 1.881,
+  "text": "Épisode un. Le menu."
+ },
+ "n5_07": {
+  "who": "Karim",
+  "file": "voix-off/n5_07.mp3",
+  "dur": 2.377,
+  "text": "Trois plats. Trois tables."
+ },
+ "n5_08": {
+  "who": "Karim",
+  "file": "voix-off/n5_08.mp3",
+  "dur": 2.011,
+  "text": "Je choisis la table."
+ },
+ "n5_09": {
+  "who": "Sami",
+  "file": "voix-off/n5_09.mp3",
+  "dur": 1.358,
+  "text": "Et moi, le plat."
+ },
+ "n5_10": {
+  "who": "N",
+  "file": "voix-off/n5_10.mp3",
+  "dur": 1.202,
+  "text": "Sers le bon plat."
+ },
+ "n5_11": {
+  "who": "N",
+  "file": "voix-off/n5_11.mp3",
+  "dur": 1.907,
+  "text": "Le cuisinier hoche la tête."
+ },
+ "n5_12": {
+  "who": "Karim",
+  "file": "voix-off/n5_12.mp3",
+  "dur": 1.463,
+  "text": "Ce plat me plaît."
+ },
+ "n5_13": {
+  "who": "N",
+  "file": "voix-off/n5_13.mp3",
+  "dur": 2.456,
+  "text": "Le cuisinier hausse les épaules."
+ },
+ "n5_14": {
+  "who": "Karim",
+  "file": "voix-off/n5_14.mp3",
+  "dur": 2.403,
+  "text": "Bof. Pas terrible."
+ },
+ "n5_15": {
+  "who": "N",
+  "file": "voix-off/n5_15.mp3",
+  "dur": 1.489,
+  "text": "Le menu est compris."
+ },
+ "n5_16": {
+  "who": "Sami",
+  "file": "voix-off/n5_16.mp3",
+  "dur": 3.056,
+  "text": "Daube. Fenêtre. Toujours."
+ },
+ "n5_17": {
+  "who": "N",
+  "file": "voix-off/n5_17.mp3",
+  "dur": 1.672,
+  "text": "Le menu reste flou."
+ },
+ "n5_18": {
+  "who": "Sami",
+  "file": "voix-off/n5_18.mp3",
+  "dur": 2.273,
+  "text": "J’ai servi au hasard."
+ },
+ "n5_19": {
+  "who": "N",
+  "file": "voix-off/n5_19.mp3",
+  "dur": 1.985,
+  "text": "Épisode deux. Le jardin."
+ },
+ "n5_20": {
+  "who": "N",
+  "file": "voix-off/n5_20.mp3",
+  "dur": 1.881,
+  "text": "Trois portes. Un serveur."
+ },
+ "n5_21": {
+  "who": "Karim",
+  "file": "voix-off/n5_21.mp3",
+  "dur": 2.377,
+  "text": "Une porte reste fermée."
+ },
+ "n5_22": {
+  "who": "Sami",
+  "file": "voix-off/n5_22.mp3",
+  "dur": 0.993,
+  "text": "Laquelle ?"
+ },
+ "n5_23": {
+  "who": "N",
+  "file": "voix-off/n5_23.mp3",
+  "dur": 1.75,
+  "text": "Une porte ne sert à rien."
+ },
+ "n5_24": {
+  "who": "N",
+  "file": "voix-off/n5_24.mp3",
+  "dur": 1.907,
+  "text": "Dix jetons. Trois portes."
+ },
+ "n5_25": {
+  "who": "Sami",
+  "file": "voix-off/n5_25.mp3",
+  "dur": 1.802,
+  "text": "À moi de choisir."
+ },
+ "n5_26": {
+  "who": "N",
+  "file": "voix-off/n5_26.mp3",
+  "dur": 2.011,
+  "text": "Le serveur garde une porte."
+ },
+ "n5_27": {
+  "who": "N",
+  "file": "voix-off/n5_27.mp3",
+  "dur": 1.202,
+  "text": "Les portes s’ouvrent."
+ },
+ "n5_28": {
+  "who": "Karim",
+  "file": "voix-off/n5_28.mp3",
+  "dur": 1.358,
+  "text": "Tu m’as bien eu."
+ },
+ "n5_29": {
+  "who": "N",
+  "file": "voix-off/n5_29.mp3",
+  "dur": 1.776,
+  "text": "Le serveur sourit trop."
+ },
+ "n5_30": {
+  "who": "Sami",
+  "file": "voix-off/n5_30.mp3",
+  "dur": 1.672,
+  "text": "J’ai laissé une porte."
+ },
+ "n5_31": {
+  "who": "N",
+  "file": "voix-off/n5_31.mp3",
+  "dur": 2.168,
+  "text": "Épisode trois. Le passage."
+ },
+ "n5_32": {
+  "who": "Karim",
+  "file": "voix-off/n5_32.mp3",
+  "dur": 2.482,
+  "text": "Pousse-toi, le serveur."
+ },
+ "n5_33": {
+  "who": "Sami",
+  "file": "voix-off/n5_33.mp3",
+  "dur": 1.411,
+  "text": "Mon plateau est plein."
+ },
+ "n5_34": {
+  "who": "N",
+  "file": "voix-off/n5_34.mp3",
+  "dur": 1.306,
+  "text": "Un seul passe."
+ },
+ "n5_35": {
+  "who": "N",
+  "file": "voix-off/n5_35.mp3",
+  "dur": 2.299,
+  "text": "Les écouteurs. Encore une fois."
+ },
+ "n5_36": {
+  "who": "Sami",
+  "file": "voix-off/n5_36.mp3",
+  "dur": 2.116,
+  "text": "Je ne peux plus reculer."
+ },
+ "n5_37": {
+  "who": "Karim",
+  "file": "voix-off/n5_37.mp3",
+  "dur": 2.116,
+  "text": "D’accord. Je cède."
+ },
+ "n5_38": {
+  "who": "N",
+  "file": "voix-off/n5_38.mp3",
+  "dur": 1.202,
+  "text": "Tout se casse."
+ },
+ "n5_39": {
+  "who": "Karim",
+  "file": "voix-off/n5_39.mp3",
+  "dur": 1.672,
+  "text": "Aïe. Mon plateau."
+ },
+ "n5_40": {
+  "who": "Karim",
+  "file": "voix-off/n5_40.mp3",
+  "dur": 2.011,
+  "text": "Merci, le serveur."
+ },
+ "n5_41": {
+  "who": "Sami",
+  "file": "voix-off/n5_41.mp3",
+  "dur": 1.384,
+  "text": "Un seul passe."
+ },
+ "n5_42": {
+  "who": "N",
+  "file": "voix-off/n5_42.mp3",
+  "dur": 1.515,
+  "text": "Le passage est libre."
+ },
+ "n5_43": {
+  "who": "Sami",
+  "file": "voix-off/n5_43.mp3",
+  "dur": 1.855,
+  "text": "J’ai trouvé la mesure."
+ },
+ "n5_44": {
+  "who": "N",
+  "file": "voix-off/n5_44.mp3",
+  "dur": 1.75,
+  "text": "Le plateau tremble encore."
+ },
+ "n5_45": {
+  "who": "Sami",
+  "file": "voix-off/n5_45.mp3",
+  "dur": 2.456,
+  "text": "J’ai forcé, ou trop reculé."
+ },
+ "n5_46": {
+  "who": "N",
+  "file": "voix-off/n5_46.mp3",
+  "dur": 2.403,
+  "text": "Trois épreuves. Une seule addition."
+ },
+ "n5_47": {
+  "who": "Mamie",
+  "file": "voix-off/n5_47.mp3",
+  "dur": 2.482,
+  "text": "Venez. On va souffler."
+ },
+ "n5_48": {
+  "who": "Mamie",
+  "file": "voix-off/n5_48.mp3",
+  "dur": 1.933,
+  "text": "Je voulais que vous appreniez"
+ },
+ "n5_49": {
+  "who": "Mamie",
+  "file": "voix-off/n5_49.mp3",
+  "dur": 1.411,
+  "text": "à vous parler."
+ }
+}

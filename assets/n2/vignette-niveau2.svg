@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="Le Gros Gâteau">
+  <defs>
+    <linearGradient id="vWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A2A5C"/><stop offset="1" stop-color="#241B42"/>
+    </linearGradient>
+    <linearGradient id="vFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A3320"/><stop offset="1" stop-color="#2C1D12"/>
+    </linearGradient>
+    <linearGradient id="vIcing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4DE"/><stop offset="1" stop-color="#F6D9A8"/>
+    </linearGradient>
+    <linearGradient id="vSponge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8A85C"/><stop offset="1" stop-color="#C57F3C"/>
+    </linearGradient>
+    <radialGradient id="vGlow"><stop offset="0" stop-color="#FFDF6B" stop-opacity=".55"/><stop offset="1" stop-color="#FFDF6B" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <!-- mur + lambris -->
+  <rect width="200" height="120" fill="url(#vWall)"/>
+  <g fill="#000" opacity=".16">
+    <rect x="0" y="10" width="200" height="2"/><rect x="0" y="26" width="200" height="2"/>
+    <rect x="0" y="42" width="200" height="2"/><rect x="0" y="58" width="200" height="2"/>
+  </g>
+  <rect y="78" width="200" height="42" fill="url(#vFloor)"/>
+  <g stroke="#000" stroke-opacity=".22" stroke-width="1">
+    <path d="M0 88H200M0 100H200M0 112H200"/>
+  </g>
+
+  <!-- halo de lampe -->
+  <circle cx="100" cy="46" r="52" fill="url(#vGlow)"/>
+  <path d="M100 0v14" stroke="#FFF4DE" stroke-width="1.6"/>
+  <path d="M86 14h28l7 10H79z" fill="#7A4EAB"/>
+  <ellipse cx="100" cy="25" rx="6" ry="3" fill="#FFDF6B" opacity=".9"/>
+
+  <!-- guirlande -->
+  <path d="M0 8Q50 22 100 10T200 16" fill="none" stroke="#F4B942" stroke-width="1" opacity=".7"/>
+  <g>
+    <path d="M22 14l4 7-8 0z" fill="#FF8A7A"/><path d="M58 18l4 7-8 0z" fill="#5FD3CE"/>
+    <path d="M96 12l4 7-8 0z" fill="#FFDF6B"/><path d="M134 12l4 7-8 0z" fill="#D2A8F0"/>
+    <path d="M172 16l4 7-8 0z" fill="#FF8A7A"/>
+  </g>
+
+  <!-- pendule (20:00) -->
+  <g transform="translate(24,46)">
+    <circle r="9" fill="#F2C200"/><circle r="7" fill="#FFF4DE"/>
+    <path d="M0 0V-4.4M0 0L3 1.6" stroke="#3B2A1A" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+
+  <!-- table -->
+  <rect x="18" y="84" width="164" height="6" rx="3" fill="#6B4A2E"/>
+  <rect x="18" y="90" width="164" height="3" fill="#4A3320"/>
+
+  <!-- gâteau 3 étages -->
+  <g transform="translate(100,84)">
+    <!-- assiette -->
+    <ellipse cx="0" cy="0" rx="34" ry="5" fill="#E7E2F5" opacity=".85"/>
+    <!-- étage bas -->
+    <rect x="-25" y="-18" width="50" height="18" rx="3" fill="url(#vSponge)"/>
+    <path d="M-25 -18h50v5c-6 4-11-1-17 2s-11-3-16 0-11-1-17-2z" fill="url(#vIcing)"/>
+    <!-- étage milieu -->
+    <rect x="-17" y="-33" width="34" height="15" rx="3" fill="url(#vSponge)"/>
+    <path d="M-17 -33h34v4c-4 4-8-1-12 2s-8-3-11 0-7-1-11-2z" fill="#F7C9D8"/>
+    <!-- étage haut -->
+    <rect x="-10" y="-45" width="20" height="12" rx="3" fill="url(#vSponge)"/>
+    <path d="M-10 -45h20v4c-3 3-5-1-8 2s-5-3-7 0-3-1-5-2z" fill="url(#vIcing)"/>
+    <!-- bougies -->
+    <g stroke="#FFF4DE" stroke-width="2" stroke-linecap="round">
+      <path d="M-6 -45v-7"/><path d="M0 -45v-9"/><path d="M6 -45v-7"/>
+    </g>
+    <g fill="#FFDF6B">
+      <path d="M-6 -54q2 3 0 5q-2-2 0-5z"/><path d="M0 -57q2.4 3.6 0 6q-2.4-2.4 0-6z"/><path d="M6 -54q2 3 0 5q-2-2 0-5z"/>
+    </g>
+    <circle cx="0" cy="-52" r="9" fill="#FFDF6B" opacity=".28"/>
+    <!-- cerise -->
+    <circle cx="0" cy="-47" r="2.2" fill="#E8455F"/>
+  </g>
+
+  <!-- Sami & Sara, de part et d'autre -->
+  <g transform="translate(52,86)">
+    <ellipse cx="0" cy="10" rx="11" ry="3" fill="#000" opacity=".3"/>
+    <path d="M-8 8q0-14 8-14t8 14z" fill="#FF8A7A"/>
+    <circle cx="0" cy="-9" r="7.5" fill="#FF8A7A"/>
+    <path d="M-7 -12l-3-6 6 2zM7 -12l3-6-6 2z" fill="#FF8A7A"/>
+    <circle cx="-2.6" cy="-10" r="1.2" fill="#3B2A1A"/><circle cx="2.6" cy="-10" r="1.2" fill="#3B2A1A"/>
+  </g>
+  <g transform="translate(148,86)">
+    <ellipse cx="0" cy="10" rx="11" ry="3" fill="#000" opacity=".3"/>
+    <path d="M-8 8q0-14 8-14t8 14z" fill="#5FD3CE"/>
+    <circle cx="0" cy="-9" r="7.5" fill="#5FD3CE"/>
+    <path d="M-7 -12l-3-6 6 2zM7 -12l3-6-6 2z" fill="#5FD3CE"/>
+    <circle cx="-2.6" cy="-10" r="1.2" fill="#3B2A1A"/><circle cx="2.6" cy="-10" r="1.2" fill="#3B2A1A"/>
+  </g>
+
+  <!-- vignettage -->
+  <rect width="200" height="120" fill="none"/>
+  <path d="M0 0h200v120H0z" fill="none"/>
+</svg>

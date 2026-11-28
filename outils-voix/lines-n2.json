@@ -1,0 +1,470 @@
+[
+ {
+  "n": 0,
+  "id": "n2_01",
+  "who": "N",
+  "text": "Vingt heures. Encore.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": "20 : 00 · Le gros gâteau"
+ },
+ {
+  "n": 1,
+  "id": "n2_02",
+  "who": "N",
+  "text": "Cette fois, le gâteau est arrivé. Il est… énorme.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 2,
+  "id": "n2_03",
+  "who": "Sami",
+  "text": "C’est un gâteau ou une colline ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 3,
+  "id": "n2_04",
+  "who": "Karim",
+  "text": "C’est un gâteau. Un très gros gâteau.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 4,
+  "id": "n2_05",
+  "who": "Sara",
+  "text": "Il est trop grand pour la table.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 5,
+  "id": "n2_06",
+  "who": "Mamie",
+  "text": "On le porte à deux. Ou on grignote.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 6,
+  "id": "n2_07",
+  "who": "Mamie",
+  "text": "À toi de voir, mon grand.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 7,
+  "id": "n2_08",
+  "who": "Sami",
+  "text": "Tout seul, il me tombe dessus. J’ai compris.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 8,
+  "id": "n2_09",
+  "who": "N",
+  "text": "Sara grignote. Toujours. Pour l’instant.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 9,
+  "id": "n2_10",
+  "who": "Sara",
+  "text": "Moi je suis une fille de confiance… jusqu’au dessert.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 10,
+  "id": "n2_11",
+  "who": "Sara",
+  "text": "Je grignote. C’est plus sûr.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 11,
+  "id": "n2_12",
+  "who": "Karim",
+  "text": "Moi je dis : on le porte !",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 12,
+  "id": "n2_13",
+  "who": "Mamie",
+  "text": "Doucement, mes petits.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 13,
+  "id": "n2_31",
+  "who": "N",
+  "text": "Sara relève la tête. Elle te regarde.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 14,
+  "id": "n2_32",
+  "who": "Sara",
+  "text": "Je note tout. Même toi.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 15,
+  "id": "n2_33",
+  "who": "Sami",
+  "text": "Elle copie ce que je viens de faire ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 16,
+  "id": "n2_14",
+  "who": "Karim",
+  "text": "Hé, tu portes tout seul ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 17,
+  "id": "n2_15",
+  "who": "N",
+  "text": "Le gâteau penche.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 18,
+  "id": "n2_16",
+  "who": "N",
+  "text": "BADABOUM.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 19,
+  "id": "n2_17",
+  "who": "Karim",
+  "text": "HA ! Il a glissé !",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 20,
+  "id": "n2_18",
+  "who": "Sara",
+  "text": "Tu portais tout seul, aussi.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 21,
+  "id": "n2_19",
+  "who": "Mamie",
+  "text": "Mon pauvre chou.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 22,
+  "id": "n2_20",
+  "who": "Sami",
+  "text": "J’ai payé. Mais j’ai compris.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 23,
+  "id": "n2_48",
+  "who": "Sara",
+  "text": "Toute seule… ça glisse.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 24,
+  "id": "n2_49",
+  "who": "N",
+  "text": "BADABOUM.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 25,
+  "id": "n2_50",
+  "who": "Karim",
+  "text": "HA ! Sara aussi !",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 26,
+  "id": "n2_51",
+  "who": "Sami",
+  "text": "Je grignotais. Tranquille.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 27,
+  "id": "n2_52",
+  "who": "Mamie",
+  "text": "Personne ne porte tout seul.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 28,
+  "id": "n2_21",
+  "who": "N",
+  "text": "À deux, le gâteau tient.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 29,
+  "id": "n2_22",
+  "who": "Sara",
+  "text": "Ah. C’était donc ça.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 30,
+  "id": "n2_23",
+  "who": "Karim",
+  "text": "Miam ! Miam !",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 31,
+  "id": "n2_24",
+  "who": "Mamie",
+  "text": "Voilà. Ensemble.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 32,
+  "id": "n2_25",
+  "who": "N",
+  "text": "On grignote. C’est sûr. C’est tiède.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 33,
+  "id": "n2_26",
+  "who": "Mamie",
+  "text": "C’est bien aussi, tu sais.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 34,
+  "id": "n2_27",
+  "who": "Sami",
+  "text": "Attends… je rembobine.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 35,
+  "id": "n2_28",
+  "who": "N",
+  "text": "La scène rejoue. Sara refait pareil.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 36,
+  "id": "n2_29",
+  "who": "Sami",
+  "text": "Elle a refait exactement pareil.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 37,
+  "id": "n2_30",
+  "who": "N",
+  "text": "Plus de bougie. Le temps tient bon.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 38,
+  "id": "n2_34",
+  "who": "Sara",
+  "text": "Pari : si tu portes, je fais quoi ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 39,
+  "id": "n2_35",
+  "who": "Sara",
+  "text": "Réfléchis bien. Une part en jeu.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 40,
+  "id": "n2_36",
+  "who": "Sara",
+  "text": "Perdu. Tu me connais mal.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 41,
+  "id": "n2_37",
+  "who": "Sara",
+  "text": "Gagné. Tu me connais.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 42,
+  "id": "n2_38",
+  "who": "N",
+  "text": "Le silence s’installe. Doré.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": "Silence doré"
+ },
+ {
+  "n": 43,
+  "id": "n2_39",
+  "who": "Mamie",
+  "text": "Voilà. Ensemble, toujours.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 44,
+  "id": "n2_40",
+  "who": "Karim",
+  "text": "Le plus gros morceau, c’était ça.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 45,
+  "id": "n2_41",
+  "who": "Sara",
+  "text": "Je note : Sami a insisté.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 46,
+  "id": "n2_42",
+  "who": "Sami",
+  "text": "Le gâteau peut être coupé.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 47,
+  "id": "n2_47",
+  "who": "Mamie",
+  "text": "Tu es tombé. Et tu as recommencé.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 48,
+  "id": "n2_43",
+  "who": "N",
+  "text": "Le silence s’installe. Tiède.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": "Silence tiède"
+ },
+ {
+  "n": 49,
+  "id": "n2_44",
+  "who": "Mamie",
+  "text": "C’est bien. C’est sûr.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 50,
+  "id": "n2_45",
+  "who": "Karim",
+  "text": "Y avait plus de gâteau ?",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ },
+ {
+  "n": 51,
+  "id": "n2_46",
+  "who": "Sami",
+  "text": "On a mangé. C’est déjà ça.",
+  "kind": "talk",
+  "hold": 300,
+  "cap": ""
+ }
+]
